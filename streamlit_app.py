@@ -1,10 +1,15 @@
 """Fasal Doctor - Streamlit web app.
 
-Upload a photo of a crop leaf (tomato, potato or corn/maize) and the app
-tells you the disease (or healthy), how sure it is, and simple advice.
+Upload a photo of a crop leaf (tomato, potato, corn/maize, pepper, wheat,
+rice or cotton) and the app tells you the disease (or healthy), how sure
+it is, and simple advice.
 
 This is the Streamlit version of app.py (Gradio). Same model, same
 128x128 preprocessing, same advice text from advice.py.
+
+The app speaks 7 languages (English, Urdu, Korean, Italian, German,
+Chinese, Arabic). Only the displayed text is translated - the model,
+the prediction logic and the 25 classes are exactly the same.
 
 Run locally:  streamlit run streamlit_app.py
 Then open http://localhost:8501 in your browser.
@@ -20,7 +25,12 @@ import streamlit as st
 import tensorflow as tf
 from PIL import Image
 
-from advice import ADVICE, DISPLAY_NAME
+from advice import (
+    LANGUAGES,
+    get_advice,
+    get_display_name,
+    get_ui_text,
+)
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
@@ -51,12 +61,15 @@ def load_model():
     return tf.keras.models.load_model(MODEL_PATH)
 
 
-def predict_pil(image, model):
+def predict_pil(image, model, lang="en"):
     """image: PIL image. Returns (disease, confidence, advice text).
 
     Same logic as predict() in app.py: RGB, resize to 128x128, float32,
-    argmax over the 12 classes, top-3 alternatives, plain-English advice.
+    argmax over all classes, top-3 alternatives, plain advice.
+    Only the displayed text is translated (lang); the prediction itself
+    is identical in every language.
     """
+    ui = get_ui_text(lang)
     img = image.convert("RGB").resize((IMG_SIZE, IMG_SIZE))
     arr = np.expand_dims(np.array(img, dtype=np.float32), axis=0)
     probs = model.predict(arr, verbose=0)[0]
@@ -67,42 +80,45 @@ def predict_pil(image, model):
     # top-3 list for the user to see the close alternatives
     order = np.argsort(probs)[::-1][:3]
     top3 = "\n".join(
-        f"{DISPLAY_NAME.get(CLASS_NAMES[i], CLASS_NAMES[i])}: {probs[i] * 100:.1f}%"
+        f"{get_display_name(lang, CLASS_NAMES[i])}: {probs[i] * 100:.1f}%"
         for i in order
     )
-    advice = ADVICE.get(name, "")
-    note = (
-        "This is a first guess from a photo. Please confirm with your local "
-        "agriculture office before spraying any chemical."
-    )
+    advice = get_advice(lang, name)
+    note = ui["note"]
     return (
-        DISPLAY_NAME.get(name, name),
+        get_display_name(lang, name),
         f"{conf * 100:.1f}%",
-        f"{advice}\n\nOther possibilities:\n{top3}\n\n{note}",
+        f"{advice}\n\n{ui['other_possibilities']}\n{top3}\n\n{note}",
     )
 
 
 if __name__ == "__main__":
-    st.set_page_config(page_title="Fasal Doctor - Crop Disease Check")
-    st.title("Fasal Doctor - Crop Disease Check")
-    st.write(
-        "Take a clear photo of ONE leaf (tomato, potato or corn/maize) and "
-        "upload it. The app tells you the disease and simple advice."
+    # Language selector first, so the whole page follows the choice.
+    lang = st.selectbox(
+        "🌐 Language",
+        options=list(LANGUAGES.keys()),
+        format_func=lambda code: LANGUAGES[code],
+        index=0,
     )
+    ui = get_ui_text(lang)
+
+    st.set_page_config(page_title="Fasal Doctor - Crop Disease Check")
+    st.title(ui["title"])
+    st.write(ui["subtitle"])
 
     uploaded = st.file_uploader(
-        "Upload a leaf photo", type=["jpg", "jpeg", "png"]
+        ui["upload_label"], type=["jpg", "jpeg", "png"]
     )
 
     if uploaded is not None:
         image = Image.open(uploaded)
-        st.image(image, caption="Your leaf photo", use_container_width=True)
-        with st.spinner("Checking the leaf..."):
+        st.image(image, caption=ui["image_caption"], use_container_width=True)
+        with st.spinner(ui["spinner"]):
             model = load_model()
-            disease, confidence, advice_text = predict_pil(image, model)
-        st.subheader("Disease")
+            disease, confidence, advice_text = predict_pil(image, model, lang)
+        st.subheader(ui["heading_disease"])
         st.write(disease)
-        st.subheader("How sure (confidence)")
+        st.subheader(ui["heading_confidence"])
         st.write(confidence)
-        st.subheader("What to do")
+        st.subheader(ui["heading_what_to_do"])
         st.write(advice_text)
