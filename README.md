@@ -30,19 +30,32 @@ It works for 11 crops and 47 leaf types:
 
 For every disease the app now also shows a spray dose — but ONLY where an
 official Pakistan dose was found: the PARC Pesticide Handbook 2018, the
-AARI Faisalabad disease chart, or a Pakistan product label. Generic
-chemical names only, never a brand. Every dose comes with a safety line
+AARI Faisalabad disease chart and papers, the Mango Research Institute
+Multan, or a Pakistan product label. Generic chemical names only, never a
+brand. Every dose comes with a safety line
 (gloves and mask, no spraying in strong wind or before rain, keep children
 and animals away, and follow the pack label if it says a different dose).
 
-- **10 diseases have an official dose** (e.g. tomato/potato late blight,
-  wheat rusts, rice blast and brown spot).
+- **12 diseases have an official dose** (e.g. tomato/potato late blight,
+  wheat rusts, rice blast and brown spot; plus mango anthracnose and mango
+  powdery mildew from Pakistan-registered labels, added 26 Nov 2026).
 - **7 diseases have no official Pakistan dose found** — the app says to ask
   the local agriculture office instead of guessing.
-- **2 diseases have no cure** (cotton leaf curl virus, citrus greening) —
-  the app says so and gives management advice instead of a spray.
-- **18 new mango / banana / sugarcane diseases have no dose checked yet** —
-  the app says so honestly; doses for them are future work.
+- **11 diseases have no cure / no spray needed** (cotton leaf curl virus,
+  citrus greening, banana wilt, sugarcane viruses, grassy shoot, banded
+  chlorosis, mango die back, sugarcane smut/sett rot/pokkah boeng) — the app
+  says so and gives management advice instead of a spray (e.g. hot-water
+  sett treatment at 52°C for 18 minutes).
+- **14 diseases still have no dose checked yet** (7 from the first pass +
+  7 mango/banana/sugarcane: bacterial canker, cutting weevil, gall midge,
+  sooty mould, banana sigatoka, sugarcane brown spot and brown rust) — the
+  app says so honestly.
+- **Held out on purpose:** mango die back chemical dose (carbendazim, 2005
+  trial only — carbendazim is under residue pressure in Punjab since 2025)
+  and the sugarcane sett-dip trio (mancozeb/carboxin/benomyl, AARI 2010 —
+  benomyl's current registration is uncertain) are NOT shown as doses;
+  the app shows the verified management and tells the farmer to ask the
+  agriculture office for the current registered product.
 - A dose is never invented. A wrong dose harms a farmer's crop.
 
 ## How good is it? (honest numbers)
