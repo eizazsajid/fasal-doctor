@@ -248,6 +248,31 @@ ADVICE = {
         "leaves. It is often linked to a virus and aphids. Remove very sick plants "
         "and control aphids. Ask your agriculture office."
     ),
+    "Guava___Anthracnose": (
+        "Anthracnose (a fungus). Small black spots on the leaves and fruit. "
+        "Remove the sick leaves and fallen fruit. Give the tree air and "
+        "sunlight. A fungicide spray can help if your agriculture office "
+        "advises it."
+    ),
+    "Guava___Canker": (
+        "Canker. Raised brown spots with a rough surface on the leaves. "
+        "Remove the sick leaves. Give the tree air and sunlight. A copper "
+        "spray can help if your agriculture office advises it."
+    ),
+    "Guava___Dot": (
+        "Leaf dot. Small round green-grey dots on the leaves. It is usually "
+        "a mild disease. Remove the sick leaves and give the tree air and "
+        "sunlight. Improve drainage so the leaves dry quickly."
+    ),
+    "Guava___Rust": (
+        "Rust. Orange-red spots on the leaves. It is usually mild on healthy "
+        "trees. Remove the sick leaves, give the tree air and sunlight, and "
+        "do not let the leaves stay wet."
+    ),
+    "Guava___healthy": (
+        "Your guava leaf looks healthy. Water the soil, give it sunlight, "
+        "and check the leaves every week."
+    ),
 }
 
 # Short display names for the app (crop + disease, easy to read).
@@ -302,6 +327,11 @@ DISPLAY_NAME = {
     "Sugarcane___Smut": 'Sugarcane - Smut',
     "Sugarcane___Viral_Disease": 'Sugarcane - Viral Disease',
     "Sugarcane___Yellow_Leaf": 'Sugarcane - Yellow Leaf',
+    "Guava___Anthracnose": 'Guava - Anthracnose',
+    "Guava___Canker": 'Guava - Canker',
+    "Guava___Dot": 'Guava - Dot',
+    "Guava___Rust": 'Guava - Rust',
+    "Guava___healthy": 'Guava - Healthy',
 }
 
 # ---------------------------------------------------------------------------
@@ -325,7 +355,7 @@ LANGUAGES = {
 UI_TEXT = {
     "en": {
         "title": "Fasal Doctor - Crop Disease Check",
-        "subtitle": "Take a clear photo of ONE leaf (tomato, potato, corn/maize, pepper, wheat, rice, cotton, orange, mango, banana or sugarcane) and upload it. The app tells you the disease and simple advice.",
+        "subtitle": "Take a clear photo of ONE leaf (tomato, potato, corn/maize, pepper, wheat, rice, cotton, orange, mango, banana, sugarcane or guava) and upload it. The app tells you the disease and simple advice.",
         "upload_label": "Upload a leaf photo",
         "image_caption": "Your leaf photo",
         "spinner": "Checking the leaf...",
@@ -339,7 +369,7 @@ UI_TEXT = {
         ),
         "how_to_title": "\U0001f4d6 How to use this app",
         "how_to": (
-            "**1. Pick ONE sick leaf** from the plant \u2014 tomato, potato, corn, pepper, wheat, rice, cotton, orange, mango, banana or sugarcane.\n"
+            "**1. Pick ONE sick leaf** from the plant \u2014 tomato, potato, corn, pepper, wheat, rice, cotton, orange, mango, banana, sugarcane or guava.\n"
             "**2. Take a clear photo** of the leaf in daylight, close up, with "
             "the whole leaf in the photo.\n"
             "**3. Tap Upload** and choose the photo.\n"
@@ -352,13 +382,13 @@ UI_TEXT = {
             "photo from far away does not work well."
         ),
         "about": (
-            "Free for farmers \u2022 Checks 47 diseases in 11 crops \u2022 "
+            "Free for farmers \u2022 Checks 52 diseases in 12 crops \u2022 "
             "Built by Eizaz Sajid"
         ),
     },
     "ur": {
         "title": "Fasal Doctor - فصل کی بیماری کی جانچ",
-        "subtitle": "ایک پتے (ٹماٹر، آلو، مکئی، مرچ، گندم، چاول، کپاس، کینو، آم، کیلا یا گنا) کی صاف تصویر لیں اور اپ لوڈ کریں۔ ایپ آپ کو بیماری اور آسان مشورہ بتائے گی۔",
+        "subtitle": "ایک پتے (ٹماٹر، آلو، مکئی، مرچ، گندم، چاول، کپاس، کینو، آم، کیلا، گنا یا امرود) کی صاف تصویر لیں اور اپ لوڈ کریں۔ ایپ آپ کو بیماری اور آسان مشورہ بتائے گی۔",
         "upload_label": "پتے کی تصویر اپ لوڈ کریں",
         "image_caption": "آپ کے پتے کی تصویر",
         "spinner": "پتا چیک کیا جا رہا ہے...",
@@ -372,7 +402,7 @@ UI_TEXT = {
         ),
         "how_to_title": "\U0001f4d6 \u0627\u06cc\u067e \u06a9\u06cc\u0633\u06d2 \u0627\u0633\u062a\u0639\u0645\u0627\u0644 \u06a9\u0631\u06cc\u06ba",
         "how_to": (
-            "**1. \u067e\u0648\u062f\u06d2 \u0633\u06d2 \u0627\u06cc\u06a9 \u0628\u06cc\u0645\u0627\u0631 \u067e\u062a\u0627 \u0686\u0646\u06cc\u06ba** \u2014 \u0679\u0645\u0627\u0679\u0631\u060c \u0622\u0644\u0648\u060c \u0645\u06a9\u0626\u06cc\u060c \u0645\u0631\u0686\u060c \u06af\u0646\u062f\u0645\u060c \u0686\u0627\u0648\u0644\u060c \u06a9\u067e\u0627\u0633\u060c \u06a9\u06cc\u0646\u0648\u060c \u0622\u0645\u060c \u06a9\u06cc\u0644\u0627 \u06cc\u0627 \u06af\u0646\u0627\u06d4\n"
+            "**1. \u067e\u0648\u062f\u06d2 \u0633\u06d2 \u0627\u06cc\u06a9 \u0628\u06cc\u0645\u0627\u0631 \u067e\u062a\u0627 \u0686\u0646\u06cc\u06ba** \u2014 \u0679\u0645\u0627\u0679\u0631\u060c \u0622\u0644\u0648\u060c \u0645\u06a9\u0626\u06cc\u060c \u0645\u0631\u0686\u060c \u06af\u0646\u062f\u0645\u060c \u0686\u0627\u0648\u0644\u060c \u06a9\u067e\u0627\u0633\u060c \u06a9\u06cc\u0646\u0648\u060c \u0622\u0645\u060c \u06a9\u06cc\u0644\u0627\u060c \u06af\u0646\u0627 \u06cc\u0627 \u0627\u0645\u0631\u0648\u062f\u06d4\n"
             "**2. \u062f\u0646 \u06a9\u06cc \u0631\u0648\u0634\u0646\u06cc \u0645\u06cc\u06ba \u067e\u062a\u06d2 \u06a9\u06cc \u0635\u0627\u0641 \u062a\u0635\u0648\u06cc\u0631 \u0644\u06cc\u06ba** \u2014 \u0642\u0631\u06cc\u0628 \u0633\u06d2\u060c \u067e\u0648\u0631\u0627 \u067e\u062a\u0627 "
             "\u062a\u0635\u0648\u06cc\u0631 \u0645\u06cc\u06ba \u0622\u0626\u06d2\u06d4\n"
             "**3. \u0627\u067e \u0644\u0648\u0688 \u062f\u0628\u0627\u0626\u06cc\u06ba** \u0627\u0648\u0631 \u062a\u0635\u0648\u06cc\u0631 \u0686\u0646\u06cc\u06ba\u06d4\n"
@@ -384,13 +414,13 @@ UI_TEXT = {
             "\u062f\u0648\u0631 \u0633\u06d2 \u0644\u06cc \u06af\u0626\u06cc \u062a\u0635\u0648\u06cc\u0631 \u0679\u06cc\u06a9 \u06a9\u0627\u0645 \u0646\u06c1\u06cc\u06ba \u06a9\u0631\u062a\u06cc\u06d4"
         ),
         "about": (
-            "\u06a9\u0633\u0627\u0646\u0648\u06ba \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u0641\u062a \u2022 11 \u0641\u0635\u0644\u0648\u06ba \u06a9\u06cc 47 \u0628\u06cc\u0645\u0627\u0631\u06cc\u0627\u06ba \u0686\u06cc\u06a9 \u06a9\u0631\u062a\u0627 \u06c1\u06d2 \u2022 "
+            "\u06a9\u0633\u0627\u0646\u0648\u06ba \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u0641\u062a \u2022 12 \u0641\u0635\u0644\u0648\u06ba \u06a9\u06cc 52 \u0628\u06cc\u0645\u0627\u0631\u06cc\u0627\u06ba \u0686\u06cc\u06a9 \u06a9\u0631\u062a\u0627 \u06c1\u06d2 \u2022 "
             "\u0628\u0646\u0627\u0646\u06d2 \u0648\u0627\u0644\u0627: \u0627\u0639\u0632\u0627\u0632 \u0633\u0627\u062c\u062f"
         ),
     },
     "ko": {
         "title": "Fasal Doctor - 작물 병해 진단",
-        "subtitle": "잎 한 장(토마토, 감자, 옥수수, 고추, 밀, 쌀, 목화, 오렌지, 망고, 바나나 또는 사탕수수)을 선명하게 찍어 업로드하세요. 앱이 병명과 간단한 대처법을 알려줍니다.",
+        "subtitle": "잎 한 장(토마토, 감자, 옥수수, 고추, 밀, 쌀, 목화, 오렌지, 망고, 바나나, 사탕수수 또는 구아바)을 선명하게 찍어 업로드하세요. 앱이 병명과 간단한 대처법을 알려줍니다.",
         "upload_label": "잎 사진 업로드",
         "image_caption": "내 잎 사진",
         "spinner": "잎을 확인하는 중...",
@@ -404,7 +434,7 @@ UI_TEXT = {
         ),
         "how_to_title": "\U0001f4d6 \uc571 \uc0ac\uc6a9 \ubc29\ubc95",
         "how_to": (
-            "**1. \ubcd1\ub4e0 \uc78e \ud558\ub098\ub97c \uace0\ub974\uc138\uc694** \u2014 \ud1a0\ub9c8\ud1a0, \uac10\uc790, \uc625\uc218\uc218, \uace0\ucd94, \ubc00, \uc300, \ubaa9\ud654, \uc624\ub80c\uc9c0, \ub9dd\uace0, \ubc14\ub098\ub098 \ub610\ub294 \uc0ac\ud0d5\uc218\uc218.\n"
+            "**1. \ubcd1\ub4e0 \uc78e \ud558\ub098\ub97c \uace0\ub974\uc138\uc694** \u2014 \ud1a0\ub9c8\ud1a0, \uac10\uc790, \uc625\uc218\uc218, \uace0\ucd94, \ubc00, \uc300, \ubaa9\ud654, \uc624\ub80c\uc9c0, \ub9dd\uace0, \ubc14\ub098\ub098, \uc0ac\ud0d5\uc218\uc218 \ub610\ub294 \uad6c\uc544\ubc14.\n"
             "**2. \ub0ae\uc5d0 \uc78e\uc744 \uac00\uae4c\uc774\uc5d0\uc11c \uc120\uba85\ud558\uac8c \ucc0d\uc73c\uc138\uc694** \u2014 \uc78e \uc804\uccb4\uac00 \uc0ac\uc9c4\uc5d0 "
             "\ub098\uc640\uc57c \ud569\ub2c8\ub2e4.\n"
             "**3. \uc5c5\ub85c\ub4dc\ub97c \ub20c\ub7ec** \uc0ac\uc9c4\uc744 \uc120\ud0dd\ud558\uc138\uc694.\n"
@@ -416,13 +446,13 @@ UI_TEXT = {
             "\uc548 \ub429\ub2c8\ub2e4."
         ),
         "about": (
-            "\ub18d\ubbfc\uc744 \uc704\ud55c \ubb34\ub8cc \uc571 \u2022 11\uac00\uc9c0 \uc791\ubb3c, 47\uac00\uc9c0 \ubcd1\ud574 \uc9c4\ub2e8 \u2022 "
+            "\ub18d\ubbfc\uc744 \uc704\ud55c \ubb34\ub8cc \uc571 \u2022 12\uac00\uc9c0 \uc791\ubb3c, 52\uac00\uc9c0 \ubcd1\ud574 \uc9c4\ub2e8 \u2022 "
             "\uac1c\ubc1c\uc790: Eizaz Sajid"
         ),
     },
     "it": {
         "title": "Fasal Doctor - Controllo delle malattie delle colture",
-        "subtitle": "Scatta una foto chiara di UNA foglia (pomodoro, patata, mais, peperone, grano, riso, cotone, arancia, mango, banana o canna da zucchero) e caricala. L'app ti dirà la malattia e un consiglio semplice.",
+        "subtitle": "Scatta una foto chiara di UNA foglia (pomodoro, patata, mais, peperone, grano, riso, cotone, arancia, mango, banana, canna da zucchero o guava) e caricala. L'app ti dirà la malattia e un consiglio semplice.",
         "upload_label": "Carica la foto di una foglia",
         "image_caption": "La tua foto della foglia",
         "spinner": "Controllo della foglia in corso...",
@@ -437,7 +467,7 @@ UI_TEXT = {
         ),
         "how_to_title": "\U0001f4d6 Come usare questa app",
         "how_to": (
-            "**1. Scegli UNA foglia malata** \u2014 pomodoro, patata, mais, peperone, grano, riso, cotone, arancia, mango, banana o canna da zucchero.\n"
+            "**1. Scegli UNA foglia malata** \u2014 pomodoro, patata, mais, peperone, grano, riso, cotone, arancia, mango, banana, canna da zucchero o guava.\n"
             "**2. Scatta una foto chiara** della foglia alla luce del giorno, da "
             "vicino, con tutta la foglia nella foto.\n"
             "**3. Tocca Carica** e scegli la foto.\n"
@@ -450,13 +480,13 @@ UI_TEXT = {
             "foglia da vicino \u2014 le foto del campo da lontano non funzionano bene."
         ),
         "about": (
-            "Gratis per gli agricoltori \u2022 Controlla 47 malattie in 11 colture \u2022 "
+            "Gratis per gli agricoltori \u2022 Controlla 52 malattie in 12 colture \u2022 "
             "Creata da Eizaz Sajid"
         ),
     },
     "de": {
         "title": "Fasal Doctor - Prüfung auf Pflanzenkrankheiten",
-        "subtitle": "Machen Sie ein klares Foto von EINEM Blatt (Tomate, Kartoffel, Mais, Paprika, Weizen, Reis, Baumwolle, Orange, Mango, Banane oder Zuckerrohr) und laden Sie es hoch. Die App nennt Ihnen die Krankheit und einen einfachen Rat.",
+        "subtitle": "Machen Sie ein klares Foto von EINEM Blatt (Tomate, Kartoffel, Mais, Paprika, Weizen, Reis, Baumwolle, Orange, Mango, Banane, Zuckerrohr oder Guave) und laden Sie es hoch. Die App nennt Ihnen die Krankheit und einen einfachen Rat.",
         "upload_label": "Blattfoto hochladen",
         "image_caption": "Ihr Blattfoto",
         "spinner": "Blatt wird geprüft...",
@@ -471,7 +501,7 @@ UI_TEXT = {
         ),
         "how_to_title": "\U0001f4d6 So benutzen Sie diese App",
         "how_to": (
-            "**1. W\u00e4hlen Sie EIN krankes Blatt** \u2014 Tomate, Kartoffel, Mais, Paprika, Weizen, Reis, Baumwolle, Orange, Mango, Banane oder Zuckerrohr.\n"
+            "**1. W\u00e4hlen Sie EIN krankes Blatt** \u2014 Tomate, Kartoffel, Mais, Paprika, Weizen, Reis, Baumwolle, Orange, Mango, Bananen, Zuckerrohr oder Guave.\n"
             "**2. Machen Sie ein klares Foto** des Blattes bei Tageslicht, aus "
             "der N\u00e4he, mit dem ganzen Blatt im Bild.\n"
             "**3. Tippen Sie auf Hochladen** und w\u00e4hlen Sie das Foto.\n"
@@ -485,13 +515,13 @@ UI_TEXT = {
             "funktionieren nicht gut."
         ),
         "about": (
-            "Kostenlos f\u00fcr Landwirte \u2022 Pr\u00fcft 47 Krankheiten in 11 Kulturen \u2022 "
+            "Kostenlos f\u00fcr Landwirte \u2022 Pr\u00fcft 52 Krankheiten in 12 Kulturen \u2022 "
             "Erstellt von Eizaz Sajid"
         ),
     },
     "zh": {
         "title": "Fasal Doctor - 作物病害检测",
-        "subtitle": "拍一张清晰的单片叶子照片（番茄、土豆、玉米、辣椒、小麦、水稻、棉花、橙子、芒果、香蕉或甘蔗）并上传。应用会告诉您病害名称和简单的处理建议。",
+        "subtitle": "拍一张清晰的单片叶子照片（番茄、土豆、玉米、辣椒、小麦、水稻、棉花、橙子、芒果、香蕉、甘蔗或番石榴）并上传。应用会告诉您病害名称和简单的处理建议。",
         "upload_label": "上传叶片照片",
         "image_caption": "您的叶片照片",
         "spinner": "正在检查叶片...",
@@ -505,7 +535,7 @@ UI_TEXT = {
         ),
         "how_to_title": "\U0001f4d6 \u5982\u4f55\u4f7f\u7528\u672c\u5e94\u7528",
         "how_to": (
-            "**1. \u6311\u9009\u4e00\u7247\u75c5\u53f6**\u2014\u2014\u756a\u8304\u3001\u571f\u8c46\u3001\u7389\u7c73\u3001\u8fa3\u6912\u3001\u5c0f\u9ea6\u3001\u6c34\u7a3b\u3001\u68c9\u82b1\u3001\u6a59\u5b50\u3001\u8292\u679c\u3001\u9999\u8549\u6216\u7518\u8517\u3002\n"
+            "**1. \u6311\u9009\u4e00\u7247\u75c5\u53f6**\u2014\u2014\u756a\u8304\u3001\u571f\u8c46\u3001\u7389\u7c73\u3001\u8fa3\u6912\u3001\u5c0f\u9ea6\u3001\u6c34\u7a3b\u3001\u68c9\u82b1\u3001\u6a59\u5b50\u3001\u8292\u679c\u3001\u9999\u8549\u3001\u7518\u8517\u6216\u756a\u77f3\u69b4\u3002\n"
             "**2. \u5728\u767d\u5929\u8fd1\u8ddd\u7a0d\u62cd\u4e00\u5f20\u6e05\u6670\u7684\u7167\u7247**\uff0c\u6574\u7247\u53f6\u5b50\u90fd\u8981\u62cd\u8fdb\u7167\u7247\u3002\n"
             "**3. \u70b9\u51fb\u4e0a\u4f20**\uff0c\u9009\u62e9\u7167\u7247\u3002\n"
             "**4. \u67e5\u770b\u7ed3\u679c**\u2014\u2014\u5e94\u7528\u4f1a\u544a\u8bc9\u60a8\u75c5\u540d\u3001\u53ef\u4fe1\u5ea6\u4ee5\u53ca\u5904\u7406\u65b9\u6cd5\u3002"
@@ -515,13 +545,13 @@ UI_TEXT = {
             "\u5c0f\u9ea6\u8bf7\u8fd1\u8ddd\u7a0d\u62cd\u5355\u7247\u53f6\u5b50\u2014\u2014\u8fdc\u5904\u62cd\u7684\u7530\u95f4\u7167\u7247\u6548\u679c\u4e0d\u597d\u3002"
         ),
         "about": (
-            "\u514d\u8d39\u4f9b\u519c\u6c11\u4f7f\u7528 \u2022 \u53ef\u68c0\u67e5 11 \u79cd\u4f5c\u7269\u7684 47 \u79cd\u75c5\u5bb3 \u2022 "
+            "\u514d\u8d39\u4f9b\u519c\u6c11\u4f7f\u7528 \u2022 \u53ef\u68c0\u67e5 12 \u79cd\u4f5c\u7269\u7684 52 \u79cd\u75c5\u5bb3 \u2022 "
             "\u5f00\u53d1\u8005\uff1aEizaz Sajid"
         ),
     },
     "ar": {
         "title": "Fasal Doctor - فحص أمراض المحاصيل",
-        "subtitle": "التقط صورة واضحة لورقة واحدة (طماطم أو بطاطس أو ذرة أو فلفل أو قمح أو أرز أو قطن أو برتقال أو مانجو أو موز أو قصب السكر أو برتقال أو مانجو أو موز أو قصب السكر) وارفعها. سيخبرك التطبيق بالمرض ونصيحة بسيطة.",
+        "subtitle": "التقط صورة واضحة لورقة واحدة (طماطم أو بطاطس أو ذرة أو فلفل أو قمح أو أرز أو قطن أو برتقال أو مانجو أو موز أو قصب السكر أو جوافة) وارفعها. سيخبرك التطبيق بالمرض ونصيحة بسيطة.",
         "upload_label": "ارفع صورة الورقة",
         "image_caption": "صورة ورقتك",
         "spinner": "جارٍ فحص الورقة...",
@@ -536,7 +566,7 @@ UI_TEXT = {
         "how_to_title": "\U0001f4d6 \u0643\u064a\u0641\u064a\u0629 \u0627\u0633\u062a\u062e\u062f\u0627\u0645 \u0647\u0630\u0627 \u0627\u0644\u062a\u0637\u0628\u064a\u0642",
         "how_to": (
             "**1. \u0627\u062e\u062a\u0631 \u0648\u0631\u0642\u0629 \u0645\u0631\u064a\u0636\u0629 \u0648\u0627\u062d\u062f\u0629** \u2014 \u0637\u0645\u0627\u0637\u0645 \u0623\u0648 \u0628\u0637\u0627\u0637\u0633 \u0623\u0648 \u0630\u0631\u0629 \u0623\u0648 \u0641\u0644\u0641\u0644 \u0623\u0648 "
-            "\u0642\u0645\u062d \u0623\u0648 \u0623\u0631\u0632 \u0623\u0648 \u0642\u0637\u0646.\n"
+            "\u0642\u0645\u062d \u0623\u0648 \u0623\u0631\u0632 \u0623\u0648 \u0642\u0637\u0646 \u0623\u0648 \u062c\u0648\u0627\u0641\u0629.\n"
             "**2. \u0627\u0644\u062a\u0642\u0637 \u0635\u0648\u0631\u0629 \u0648\u0627\u0636\u062d\u0629** \u0644\u0644\u0648\u0631\u0642\u0629 \u0641\u064a \u0636\u0648\u0621 \u0627\u0644\u0646\u0647\u0627\u0631\u060c \u0645\u0646 \u0642\u0631\u064a\u0628\u060c \u0628\u062d\u064a\u062b \u062a\u0638\u0647\u0631 "
             "\u0627\u0644\u0648\u0631\u0642\u0629 \u0643\u0627\u0645\u0644\u0629 \u0641\u064a \u0627\u0644\u0635\u0648\u0631\u0629.\n"
             "**3. \u0627\u0636\u063a\u0637 \u0632\u0631 \u0627\u0644\u0631\u0641\u0639** \u0648\u0627\u062e\u062a\u0631 \u0627\u0644\u0635\u0648\u0631\u0629.\n"
@@ -548,7 +578,7 @@ UI_TEXT = {
             "\u0627\u0644\u062d\u0642\u0644 \u0645\u0646 \u0628\u0639\u064a\u062f \u0644\u0627 \u062a\u0639\u0645\u0644 \u062c\u064a\u062f\u064b\u0627."
         ),
         "about": (
-            "\u0645\u062c\u0627\u0646\u064a \u0644\u0644\u0645\u0632\u0627\u0631\u0639\u064a\u0646 \u2022 \u064a\u0641\u062d\u0635 47 \u0645\u0631\u0636\u064b\u0627 \u0641\u064a 11 \u0645\u062d\u0635\u0648\u0644\u064b\u0627 \u2022 "
+            "\u0645\u062c\u0627\u0646\u064a \u0644\u0644\u0645\u0632\u0627\u0631\u0639\u064a\u0646 \u2022 \u064a\u0641\u062d\u0635 52 \u0645\u0631\u0636\u064b\u0627 \u0641\u064a 12 \u0645\u062d\u0635\u0648\u0644\u064b\u0627 \u2022 "
             "\u0635\u0645\u0645\u0647 \u0625\u0639\u0632\u0627\u0632 \u0633\u0627\u062c\u062f"
         ),
     },
@@ -612,6 +642,11 @@ DISPLAY_NAME_I18N = {
     "Sugarcane___Smut": 'گنا - سمٹ (Sugarcane - Smut)',
     "Sugarcane___Viral_Disease": 'گنا - وائرل بیماری (Sugarcane - Viral Disease)',
     "Sugarcane___Yellow_Leaf": 'گنا - یلو لیف (Sugarcane - Yellow Leaf)',
+    "Guava___Anthracnose": 'امرود - اینتھراکنوز (Guava - Anthracnose)',
+    "Guava___Canker": 'امرود - کینکر (Guava - Canker)',
+    "Guava___Dot": 'امرود - ڈاٹ (Guava - Dot)',
+    "Guava___Rust": 'امرود - رسٹ (Guava - Rust)',
+    "Guava___healthy": 'امرود - صحت مند (Guava - Healthy)',
     },
     "ko": {
         "Tomato___Bacterial_spot": "토마토 - 세균성 반점 (Tomato - Bacterial Spot)",
@@ -665,6 +700,11 @@ DISPLAY_NAME_I18N = {
     "Sugarcane___Smut": '사탕수수 - 깜부기병 (Sugarcane - Smut)',
     "Sugarcane___Viral_Disease": '사탕수수 - 바이러스병 (Sugarcane - Viral Disease)',
     "Sugarcane___Yellow_Leaf": '사탕수수 - 황화엽병 (Sugarcane - Yellow Leaf)',
+    "Guava___Anthracnose": '구아바 - 탄저병 (Guava - Anthracnose)',
+    "Guava___Canker": '구아바 - 궤양병 (Guava - Canker)',
+    "Guava___Dot": '구아바 - 점무늬병 (Guava - Dot)',
+    "Guava___Rust": '구아바 - 녹병 (Guava - Rust)',
+    "Guava___healthy": '구아바 - 건강함 (Guava - Healthy)',
     },
     "it": {
         "Tomato___Bacterial_spot": "Pomodoro - Macchia batterica (Tomato - Bacterial Spot)",
@@ -718,6 +758,11 @@ DISPLAY_NAME_I18N = {
     "Sugarcane___Smut": 'Canna da zucchero - Carbone (Sugarcane - Smut)',
     "Sugarcane___Viral_Disease": 'Canna da zucchero - Malattia virale (Sugarcane - Viral Disease)',
     "Sugarcane___Yellow_Leaf": 'Canna da zucchero - Ingiallimento fogliare (Sugarcane - Yellow Leaf)',
+    "Guava___Anthracnose": 'Guava - Antracnosi',
+    "Guava___Canker": 'Guava - Cancro',
+    "Guava___Dot": 'Guava - Macchie',
+    "Guava___Rust": 'Guava - Ruggine',
+    "Guava___healthy": 'Guava - Sana',
     },
     "de": {
         "Tomato___Bacterial_spot": "Tomate - Bakterienflecken (Tomato - Bacterial Spot)",
@@ -771,6 +816,11 @@ DISPLAY_NAME_I18N = {
     "Sugarcane___Smut": 'Zuckerrohr - Brand (Sugarcane - Smut)',
     "Sugarcane___Viral_Disease": 'Zuckerrohr - Viruskrankheit (Sugarcane - Viral Disease)',
     "Sugarcane___Yellow_Leaf": 'Zuckerrohr - Gelbblattkrankheit (Sugarcane - Yellow Leaf)',
+    "Guava___Anthracnose": 'Guave - Anthracnose',
+    "Guava___Canker": 'Guave - Krebs',
+    "Guava___Dot": 'Guave - Flecken',
+    "Guava___Rust": 'Guave - Rost',
+    "Guava___healthy": 'Guave - Gesund',
     },
     "zh": {
         "Tomato___Bacterial_spot": "番茄 - 细菌性斑点 (Tomato - Bacterial Spot)",
@@ -824,6 +874,11 @@ DISPLAY_NAME_I18N = {
     "Sugarcane___Smut": '甘蔗 - 黑穗病 (Sugarcane - Smut)',
     "Sugarcane___Viral_Disease": '甘蔗 - 病毒病 (Sugarcane - Viral Disease)',
     "Sugarcane___Yellow_Leaf": '甘蔗 - 黄叶病 (Sugarcane - Yellow Leaf)',
+    "Guava___Anthracnose": '番石榴 - 炭疽病',
+    "Guava___Canker": '番石榴 - 溃疡病',
+    "Guava___Dot": '番石榴 - 斑点病',
+    "Guava___Rust": '番石榴 - 锈病',
+    "Guava___healthy": '番石榴 - 健康',
     },
     "ar": {
         "Tomato___Bacterial_spot": "طماطم - البقعة البكتيرية (Tomato - Bacterial Spot)",
@@ -877,6 +932,11 @@ DISPLAY_NAME_I18N = {
     "Sugarcane___Smut": 'قصب السكر - تفحم (Sugarcane - Smut)',
     "Sugarcane___Viral_Disease": 'قصب السكر - مرض فيروسي (Sugarcane - Viral Disease)',
     "Sugarcane___Yellow_Leaf": 'قصب السكر - اصفرار الأوراق (Sugarcane - Yellow Leaf)',
+    "Guava___Anthracnose": 'جوافة - أنثراكنوز',
+    "Guava___Canker": 'جوافة - تقرح',
+    "Guava___Dot": 'جوافة - بقع',
+    "Guava___Rust": 'جوافة - صدأ',
+    "Guava___healthy": 'جوافة - سليمة',
     },
 }
 
@@ -1119,6 +1179,21 @@ ADVICE_I18N = {
         "وائرس اور چست (ایفڈ) سے جڑی ہوتی ہے۔ بہت بیمار پودے ہٹا دیں اور چست کو "
         "کنٹرول کریں۔ زراعت دفتر سے پوچھیں۔"
     ),
+    "Guava___Anthracnose": (
+        "اینتھراکنوز ہے (ایک فنگس)۔ پتوں اور پھل پر کالے دھبے پڑتے ہیں۔ بیمار پتے اور گرے ہوئے پھل ہٹا دیں۔ درخت کو ہوا اور دھوپ دیں۔ اگر زراعت دفتر مشورہ دے تو فنگس کش سپرے مدد کر سکتا ہے۔"
+    ),
+    "Guava___Canker": (
+        "کینکر ہے۔ پتوں پر بھورے ابھرے ہوئے کھردرے دھبے ہوتے ہیں۔ بیمار پتے ہٹا دیں۔ درخت کو ہوا اور دھوپ دیں۔ اگر زراعت دفتر مشورہ دے تو کاپر سپرے مدد کر سکتا ہے۔"
+    ),
+    "Guava___Dot": (
+        "پتوں پر دھبے ہیں۔ پتوں پر چھوٹے گول سبز سرمئی دھبے ہوتے ہیں۔ یہ عام طور پر ہلکی بیماری ہے۔ بیمار پتے ہٹا دیں، درخت کو ہوا اور دھوپ دیں، اور پانی کا نکاس بہتر کریں تاکہ پتے جلدی خشک ہوں۔"
+    ),
+    "Guava___Rust": (
+        "رسٹ ہے۔ پتوں پر نارنجی سرخ دھبے ہوتے ہیں۔ صحت مند درخت پر یہ عام طور پر ہلکی ہوتی ہے۔ بیمار پتے ہٹا دیں، درخت کو ہوا اور دھوپ دیں، اور پتوں کو گیلا نہ رہنے دیں۔"
+    ),
+    "Guava___healthy": (
+        "آپ کا امرود کا پتا صحت مند لگتا ہے۔ مٹی کو پانی دیں، دھوپ دیں، اور ہر ہفتے پتے چیک کریں۔"
+    ),
     },
     "ko": {
         "Tomato___Bacterial_spot": (
@@ -1314,6 +1389,21 @@ ADVICE_I18N = {
     "Sugarcane___Yellow_Leaf": (
         "황화엽병입니다. 오래된 잎부터 끝에서부터 누렇게 변합니다. 바이러스나 진딧물과 관련이 있는 경우가 많습니다. 심하게 병든 식물을 제거하고 "
         "진딧물을 방제하세요. 농업 사무소에 문의하세요."
+    ),
+    "Guava___Anthracnose": (
+        "탄저병(곰팡이)입니다. 잎과 열매에 작은 검은 반점이 생깁니다. 병든 잎과 떨어진 열매를 제거하세요. 나무에 바람과 햇빛이 들게 하세요. 농업 사무소가 권하면 살균제 살포가 도움이 될 수 있습니다."
+    ),
+    "Guava___Canker": (
+        "궤양병입니다. 잎에 갈색으로 부풀어 오른 거친 반점이 생깁니다. 병든 잎을 제거하세요. 나무에 바람과 햇빛이 들게 하세요. 농업 사무소가 권하면 구리 살균제가 도움이 될 수 있습니다."
+    ),
+    "Guava___Dot": (
+        "잎에 반점이 있습니다. 잎에 작은 둥근 녹회색 점이 생깁니다. 보통 가벼운 병입니다. 병든 잎을 제거하고, 나무에 바람과 햇빛이 들게 하며, 배수를 좋게 하여 잎이 빨리 마르게 하세요."
+    ),
+    "Guava___Rust": (
+        "녹병입니다. 잎에 주황빛 붉은 반점이 생깁니다. 건강한 나무에서는 보통 가볍습니다. 병든 잎을 제거하고, 나무에 바람과 햇빛이 들게 하며, 잎이 젖은 채로 있지 않게 하세요."
+    ),
+    "Guava___healthy": (
+        "구아바 잎이 건강해 보입니다. 흙에 물을 주고, 햇빛을 받게 하며, 매주 잎을 확인하세요."
     ),
     },
     "it": {
@@ -1568,6 +1658,21 @@ ADVICE_I18N = {
         "Ingiallimento fogliare. Le foglie ingialliscono dalla punta, a partire dalle "
         "più vecchie. Spesso è legato a un virus e agli afidi. Rimuovi le piante "
         "molto malate e controlla gli afidi. Chiedi all'ufficio agricolo."
+    ),
+    "Guava___Anthracnose": (
+        "Antracnosi (un fungo). Piccole macchie nere sulle foglie e sui frutti. Rimuovi le foglie malate e i frutti caduti. Dai aria e sole all'albero. Uno spray fungicida può aiutare se l'ufficio agricolo lo consiglia."
+    ),
+    "Guava___Canker": (
+        "Cancro. Macchie marroni sollevate e ruvide sulle foglie. Rimuovi le foglie malate. Dai aria e sole all'albero. Uno spray a base di rame può aiutare se l'ufficio agricolo lo consiglia."
+    ),
+    "Guava___Dot": (
+        "Macchie sulle foglie. Piccoli punti rotondi verde-grigi sulle foglie. Di solito è una malattia lieve. Rimuovi le foglie malate, dai aria e sole all'albero e migliora il drenaggio così le foglie si asciugano in fretta."
+    ),
+    "Guava___Rust": (
+        "Ruggine. Macchie arancioni-rosse sulle foglie. Di solito è lieve sugli alberi sani. Rimuovi le foglie malate, dai aria e sole all'albero e non lasciare le foglie bagnate."
+    ),
+    "Guava___healthy": (
+        "La tua foglia di guava sembra sana. Annaffia il terreno, dalle sole e controlla le foglie ogni settimana."
     ),
     },
     "de": {
@@ -1834,6 +1939,21 @@ ADVICE_I18N = {
         "befallene Pflanzen entfernen und Blattläuse bekämpfen. Fragen Sie das "
         "Landwirtschaftsamt."
     ),
+    "Guava___Anthracnose": (
+        "Anthracnose (ein Pilz). Kleine schwarze Flecken auf Blättern und Früchten. Entfernen Sie kranke Blätter und gefallenes Obst. Geben Sie dem Baum Luft und Sonne. Ein Fungizid-Spray kann helfen, wenn Ihr Landwirtschaftsamt es empfiehlt."
+    ),
+    "Guava___Canker": (
+        "Krebs. Erhabene braune Flecken mit rauer Oberfläche auf den Blättern. Entfernen Sie kranke Blätter. Geben Sie dem Baum Luft und Sonne. Ein Kupferspray kann helfen, wenn Ihr Landwirtschaftsamt es empfiehlt."
+    ),
+    "Guava___Dot": (
+        "Blattflecken. Kleine runde grün-graue Punkte auf den Blättern. Meist eine milde Krankheit. Entfernen Sie kranke Blätter, geben Sie dem Baum Luft und Sonne und verbessern Sie die Drainage, damit die Blätter schnell trocknen."
+    ),
+    "Guava___Rust": (
+        "Rost. Orange-rote Flecken auf den Blättern. Bei gesunden Bäumen meist mild. Entfernen Sie kranke Blätter, geben Sie dem Baum Luft und Sonne und lassen Sie die Blätter nicht nass."
+    ),
+    "Guava___healthy": (
+        "Ihr Guavenblatt sieht gesund aus. Gießen Sie den Boden, geben Sie ihm Sonne und prüfen Sie die Blätter jede Woche."
+    ),
     },
     "zh": {
         "Tomato___Bacterial_spot": (
@@ -1996,6 +2116,21 @@ ADVICE_I18N = {
     ),
     "Sugarcane___Yellow_Leaf": (
         "黄叶病。叶片从叶尖开始变黄，先是老叶。常与病毒和蚜虫有关。请移除严重病株并防治蚜虫。请咨询农业部门。"
+    ),
+    "Guava___Anthracnose": (
+        "炭疽病（一种真菌）。叶片和果实上出现小的黑色斑点。请摘除病叶和落果，让树通风见光。如果当地农业部门建议，喷洒杀菌剂会有帮助。"
+    ),
+    "Guava___Canker": (
+        "溃疡病。叶片上出现凸起的褐色粗糙斑点。请摘除病叶，让树通风见光。如果当地农业部门建议，喷洒铜制剂会有帮助。"
+    ),
+    "Guava___Dot": (
+        "叶斑病。叶片上出现小的圆形灰绿色斑点。通常病情较轻。请摘除病叶，让树通风见光，并改善排水，使叶片尽快干燥。"
+    ),
+    "Guava___Rust": (
+        "锈病。叶片上出现橙红色斑点。在健康树上通常较轻。请摘除病叶，让树通风见光，不要让叶片长时间潮湿。"
+    ),
+    "Guava___healthy": (
+        "您的番石榴叶看起来很健康。请给土壤浇水、晒太阳，并每周检查叶片。"
     ),
     },
     "ar": {
@@ -2229,6 +2364,21 @@ ADVICE_I18N = {
         "ما يرتبط بفيروس وبالمنّ. أزل النباتات المريضة بشدة وكافح المنّ. اسأل مكتب "
         "الزراعة."
     ),
+    "Guava___Anthracnose": (
+        "أنثراكنوز (فطر). بقع سوداء صغيرة على الأوراق والثمار. أزل الأوراق المريضة والثمار المتساقطة. امنح الشجرة الهواء والشمس. قد يساعد رش مبيد فطري إذا نصح مكتب الزراعة بذلك."
+    ),
+    "Guava___Canker": (
+        "تقرح. بقع بنية مرتفعة خشنة السطح على الأوراق. أزل الأوراق المريضة. امنح الشجرة الهواء والشمس. قد يساعد رش نحاسي إذا نصح مكتب الزراعة بذلك."
+    ),
+    "Guava___Dot": (
+        "بقع على الأوراق. نقاط صغيرة مستديرة رمادية خضراء على الأوراق. عادة ما يكون مرضًا خفيفًا. أزل الأوراق المريضة، وامنح الشجرة الهواء والشمس، وحسّن الصرف حتى تجف الأوراق بسرعة."
+    ),
+    "Guava___Rust": (
+        "صدأ. بقع برتقالية حمراء على الأوراق. عادة ما يكون خفيفًا على الأشجار السليمة. أزل الأوراق المريضة، وامنح الشجرة الهواء والشمس، ولا تترك الأوراق مبللة."
+    ),
+    "Guava___healthy": (
+        "ورقة الجوافة تبدو سليمة. اسقِ التربة، وامنحها الشمس، وافحص الأوراق كل أسبوع."
+    ),
     },
 }
 
@@ -2250,6 +2400,10 @@ DOSAGE_EN = {
     "Corn_(maize)___Common_rust_": 'No official Pakistan dose found for this disease — ask your local agriculture office before spraying.',
     "Corn_(maize)___Northern_Leaf_Blight": "Spray: Chlorothalonil 2–2.5 g per litre of water (PARC Handbook 2018, listed as 'Maize Leaf Blight').",
     "Cotton___Leaf_curl": 'There is no chemical cure for this virus. Control whiteflies (the insect that spreads it), remove weeds and sick plants, and use resistant varieties. Ask your agriculture office.',
+    "Guava___Anthracnose": 'No official dose checked yet for this disease — ask your local agriculture office before spraying.',
+    "Guava___Canker": 'No official dose checked yet for this disease — ask your local agriculture office before spraying.',
+    "Guava___Dot": 'No official dose checked yet for this disease — ask your local agriculture office before spraying.',
+    "Guava___Rust": 'No official dose checked yet for this disease — ask your local agriculture office before spraying.',
     "Mango___Anthracnose": 'Spray: Copper oxychloride 50% WG, 120 g per 100 litres of water (Pakistan-registered label CIR-196311/2021). Wait 10 days after the last spray before picking fruit.',
     "Mango___Bacterial_Canker": 'No official dose checked yet for this disease — ask your local agriculture office before spraying.',
     "Mango___Cutting_Weevil": 'No official dose checked yet for this disease — ask your local agriculture office before spraying.',
@@ -2290,6 +2444,10 @@ DOSAGE_UR = {
     "Corn_(maize)___Common_rust_": 'اس بیماری کے لیے پاکستان کی کوئی سرکاری خوراک نہیں ملی — سپرے سے پہلے اپنے مقامی زراعت دفتر سے پوچھیں۔',
     "Corn_(maize)___Northern_Leaf_Blight": "سپرے: کلوروتھالونل 2–2.5 گرام فی لیٹر پانی (PARC ہینڈ بک 2018، 'مکئی لیف بلائٹ' کے طور پر درج)۔",
     "Cotton___Leaf_curl": 'اس وائرس کا کوئی کیمیائی علاج نہیں ہے۔ سفید مکھی (پھیلانے والا کیڑا) کو کنٹرول کریں، جڑی بوٹیاں اور بیمار پودے نکال دیں، اور مزاحمتی اقسام استعمال کریں۔ زراعت دفتر سے پوچھیں۔',
+    "Guava___Anthracnose": 'اس بیماری کی سرکاری خوراک ابھی چیک نہیں کی گئی — سپرے سے پہلے اپنے مقامی زراعت دفتر سے پوچھیں۔',
+    "Guava___Canker": 'اس بیماری کی سرکاری خوراک ابھی چیک نہیں کی گئی — سپرے سے پہلے اپنے مقامی زراعت دفتر سے پوچھیں۔',
+    "Guava___Dot": 'اس بیماری کی سرکاری خوراک ابھی چیک نہیں کی گئی — سپرے سے پہلے اپنے مقامی زراعت دفتر سے پوچھیں۔',
+    "Guava___Rust": 'اس بیماری کی سرکاری خوراک ابھی چیک نہیں کی گئی — سپرے سے پہلے اپنے مقامی زراعت دفتر سے پوچھیں۔',
     "Mango___Anthracnose": 'سپرے: کاپر آکسی کلورائڈ 50% ڈببلیو جی، 120 گرام فی 100 لیٹر پانی (پاکستان میں رجسٹرڈ لیبل CIR-196311/2021)۔ آخری سپرے کے 10 دن بعد پھل توڑیں۔',
     "Mango___Bacterial_Canker": 'اس بیماری کی سرکاری خوراک ابھی چیک نہیں کی گئی — سپرے سے پہلے اپنے مقامی زراعت دفتر سے پوچھیں۔',
     "Mango___Cutting_Weevil": 'اس بیماری کی سرکاری خوراک ابھی چیک نہیں کی گئی — سپرے سے پہلے اپنے مقامی زراعت دفتر سے پوچھیں۔',
@@ -2327,11 +2485,11 @@ DOSAGE_UR = {
 DOSAGE_I18N = {
     "en": DOSAGE_EN,
     "ur": DOSAGE_UR,
-    "ko": {'Tomato___Early_blight': 'Spray: Propineb 500 g per acre (PARC Handbook 2018). Also: difenoconazole 160 ml per acre, or 0.5 ml per litre of water (product label).', 'Tomato___Late_blight': 'Spray: Iprovalicarb + propineb 500 g per acre (PARC Handbook 2018). Also: mancozeb + cymoxanil 600 g per acre, or chlorothalonil + metalaxyl 250 g per acre.', 'Potato___Early_blight': 'Spray: Propineb 500 g per acre (PARC Handbook 2018). Also: metiram + pyraclostrobin 300 g per acre, or difenoconazole 120–160 ml per acre.', 'Potato___Late_blight': 'Spray: Iprovalicarb + propineb 500 g per acre (PARC Handbook 2018). Also: mancozeb + cymoxanil 600 g per acre, chlorothalonil + metalaxyl 250 g per acre, or mancozeb 800 g per acre.', 'Corn_(maize)___Northern_Leaf_Blight': "Spray: Chlorothalonil 2–2.5 g per litre of water (PARC Handbook 2018, listed as 'Maize Leaf Blight').", 'Wheat___Leaf_rust': 'Spray: Propiconazole 200 ml per acre (PARC Handbook 2018). Also: triadimefon 400 g per acre.', 'Wheat___Yellow_rust': 'Spray: Tebuconazole 120 ml per acre (PARC Handbook 2018).', 'Rice___Bacterial_blight': 'Spray: Copper oxychloride 250 g per acre (AARI Faisalabad disease chart).', 'Rice___Brown_spot': 'Spray: Sulphur 1,000 g per acre (product label). Also: difenoconazole + propiconazole 120 g per acre (PARC Handbook 2018).', 'Rice___Leaf_blast': 'Spray: Tricyclazole 120 g per acre (PARC Handbook 2018). Also: tebuconazole + trifloxystrobin 65 g per acre, or difenoconazole 125 ml per acre.', 'Tomato___Bacterial_spot': '이 병에 대한 파키스탄 공식 권장량이 없습니다. 살포 전에 지역 농업 사무소에 문의하세요.', 'Tomato___Leaf_Mold': '이 병에 대한 파키스탄 공식 권장량이 없습니다. 살포 전에 지역 농업 사무소에 문의하세요.', 'Tomato___Septoria_leaf_spot': '이 병에 대한 파키스탄 공식 권장량이 없습니다. 살포 전에 지역 농업 사무소에 문의하세요.', 'Corn_(maize)___Common_rust': '이 병에 대한 파키스탄 공식 권장량이 없습니다. 살포 전에 지역 농업 사무소에 문의하세요.', 'Pepper,_bell___Bacterial_spot': '이 병에 대한 파키스탄 공식 권장량이 없습니다. 살포 전에 지역 농업 사무소에 문의하세요.', 'Wheat___Powdery_mildew': '이 병에 대한 파키스탄 공식 권장량이 없습니다. 살포 전에 지역 농업 사무소에 문의하세요.', 'Wheat___Septoria': '이 병에 대한 파키스탄 공식 권장량이 없습니다. 살포 전에 지역 농업 사무소에 문의하세요.', 'Mango___Anthracnose': 'Spray: Copper oxychloride 50% WG, 120 g per 100 litres of water (Pakistan-registered label CIR-196311/2021). Wait 10 days after the last spray before picking fruit.', 'Mango___Bacterial_Canker': '이 병에 대한 공식 권장량을 아직 확인하지 않았습니다. 살포 전에 지역 농업 사무소에 문의하세요.', 'Mango___Cutting_Weevil': '이 병에 대한 공식 권장량을 아직 확인하지 않았습니다. 살포 전에 지역 농업 사무소에 문의하세요.', 'Mango___Die_Back': '검증된 살포량이 없습니다. 감염 부위 아래 약 7cm를 잘라내고 구리 살균제를 살포하세요. 살포 전에 지역 농업 사무소에 문의하세요.', 'Mango___Gall_Midge': '이 병에 대한 공식 권장량을 아직 확인하지 않았습니다. 살포 전에 지역 농업 사무소에 문의하세요.', 'Mango___Powdery_Mildew': 'Spray: Sulphur 80% WDG, 1.875–2.50 kg per hectare in 750–1000 litres of water (Pakistan-registered label).', 'Mango___Sooty_Mould': '이 병에 대한 공식 권장량을 아직 확인하지 않았습니다. 살포 전에 지역 농업 사무소에 문의하세요.', 'Banana___Sigatoka': '이 병에 대한 공식 권장량을 아직 확인하지 않았습니다. 살포 전에 지역 농업 사무소에 문의하세요.', 'Banana___Xanthomonas': '이 병에는 치료제가 없습니다. 병든 줄기를 땅 표면에서 잘라 제거하고, 자를 때마다 도구를 불이나 소독제로 소독하며, 수꽃은 포크 모양 막대로 제거하세요. 깨끗하고 병 없는 심기 재료를 사용하세요. 농업 사무소에 문의하세요.', 'Sugarcane___Banded_Chlorosis': '이것은 병이 아니라 추위로 인한 손상입니다. 살포가 필요 없습니다. 옴은 띠는 식물에 큰 해를 주지 않습니다.', 'Sugarcane___Brown_Spot': '이 병에 대한 공식 권장량을 아직 확인하지 않았습니다. 살포 전에 지역 농업 사무소에 문의하세요.', 'Sugarcane___Brown_Rust': '이 병에 대한 공식 권장량을 아직 확인하지 않았습니다. 살포 전에 지역 농업 사무소에 문의하세요.', 'Sugarcane___Grassy_Shoot': '이 병에는 치료제가 없습니다. 파종 전에 절편을 52°C의 뜨거운 물에 18분간 담그고, 건강한 무병 종자를 사용하며, 병든 포기들을 뽑아 태우세요. 병든 작물의 그루터기는 두지 마세요. 농업 사무소에 문의하세요.', 'Sugarcane___Pokkah_Boeng': '잎 살포량은 검증되지 않았습니다. 파종 전에 절편을 52°C의 뜨거운 물에 18분간 담그고 건강한 절편을 사용하세요. 화학 침지제는 현재 등록된 제품을 농업 사무소에 문의하세요. 오래된 약제는 더 이상 등록되지 않았을 수 있습니다.', 'Sugarcane___Sett_Rot': '파종 전에 절편을 52°C의 뜨거운 물에 18분간 담그고, 병 없는 밭에서 얻은 건강한 절편을 사용하세요. 화학 침지제는 현재 등록된 제품을 농업 사무소에 문의하세요.', 'Sugarcane___Smut': '파종 전에 절편을 52°C의 뜨거운 물에 18분간 담그고 건강한 절편을 사용하세요. 깬부기병 저항성 품종을 심고, 병든 포기를 정기적으로 뽑아내고, 병든 작물의 그루터기는 두지 마세요. 화학 침지제는 현재 등록된 제품을 농업 사무소에 문의하세요.', 'Sugarcane___Viral_Disease': '바이러스병에는 화학 치료제가 없습니다. 건강하고 바이러스 없는 종자를 사용하고, 저항성 품종을 재배하며, 병든 식물을 뽑아내고, 바이러스를 옮기는 진딧이를 방제하세요. 농업 사무소에 문의하세요.', 'Sugarcane___Yellow_Leaf': '이 바이러스병에는 화학 치료제가 없습니다. 무병 종자와 저항성 품종을 사용하고, 진딧이를 방제하며, 마른 잎을 떼어내세요. 농업 사무소에 문의하세요.', 'Cotton___Leaf_curl': '이 바이러스에는 치료제가 없습니다. 매개충(가루이)을 방제하고, 잡초와 병든 식물을 제거하며, 저항성 품종을 사용하세요. 농업 사무소에 문의하세요.', 'Orange___Haunglongbing_(Citrus_greening)': '감귤 녹화병에는 치료제가 없습니다. 매개충(감귤나무이)을 방제하고, 건강한 묘목만 심으며, 심하게 병든 나무는 제거하세요. 농업 사무소에 문의하세요.'},
-    "it": {'Tomato___Early_blight': 'Spray: Propineb 500 g per acre (PARC Handbook 2018). Also: difenoconazole 160 ml per acre, or 0.5 ml per litre of water (product label).', 'Tomato___Late_blight': 'Spray: Iprovalicarb + propineb 500 g per acre (PARC Handbook 2018). Also: mancozeb + cymoxanil 600 g per acre, or chlorothalonil + metalaxyl 250 g per acre.', 'Potato___Early_blight': 'Spray: Propineb 500 g per acre (PARC Handbook 2018). Also: metiram + pyraclostrobin 300 g per acre, or difenoconazole 120–160 ml per acre.', 'Potato___Late_blight': 'Spray: Iprovalicarb + propineb 500 g per acre (PARC Handbook 2018). Also: mancozeb + cymoxanil 600 g per acre, chlorothalonil + metalaxyl 250 g per acre, or mancozeb 800 g per acre.', 'Corn_(maize)___Northern_Leaf_Blight': "Spray: Chlorothalonil 2–2.5 g per litre of water (PARC Handbook 2018, listed as 'Maize Leaf Blight').", 'Wheat___Leaf_rust': 'Spray: Propiconazole 200 ml per acre (PARC Handbook 2018). Also: triadimefon 400 g per acre.', 'Wheat___Yellow_rust': 'Spray: Tebuconazole 120 ml per acre (PARC Handbook 2018).', 'Rice___Bacterial_blight': 'Spray: Copper oxychloride 250 g per acre (AARI Faisalabad disease chart).', 'Rice___Brown_spot': 'Spray: Sulphur 1,000 g per acre (product label). Also: difenoconazole + propiconazole 120 g per acre (PARC Handbook 2018).', 'Rice___Leaf_blast': 'Spray: Tricyclazole 120 g per acre (PARC Handbook 2018). Also: tebuconazole + trifloxystrobin 65 g per acre, or difenoconazole 125 ml per acre.', 'Tomato___Bacterial_spot': "Non è stata trovata una dose ufficiale pakistana per questa malattia — chiedi all'ufficio agricolo locale prima di spruzzare.", 'Tomato___Leaf_Mold': "Non è stata trovata una dose ufficiale pakistana per questa malattia — chiedi all'ufficio agricolo locale prima di spruzzare.", 'Tomato___Septoria_leaf_spot': "Non è stata trovata una dose ufficiale pakistana per questa malattia — chiedi all'ufficio agricolo locale prima di spruzzare.", 'Corn_(maize)___Common_rust': "Non è stata trovata una dose ufficiale pakistana per questa malattia — chiedi all'ufficio agricolo locale prima di spruzzare.", 'Pepper,_bell___Bacterial_spot': "Non è stata trovata una dose ufficiale pakistana per questa malattia — chiedi all'ufficio agricolo locale prima di spruzzare.", 'Wheat___Powdery_mildew': "Non è stata trovata una dose ufficiale pakistana per questa malattia — chiedi all'ufficio agricolo locale prima di spruzzare.", 'Wheat___Septoria': "Non è stata trovata una dose ufficiale pakistana per questa malattia — chiedi all'ufficio agricolo locale prima di spruzzare.", 'Mango___Anthracnose': 'Spray: Copper oxychloride 50% WG, 120 g per 100 litres of water (Pakistan-registered label CIR-196311/2021). Wait 10 days after the last spray before picking fruit.', 'Mango___Bacterial_Canker': "Non è stata ancora verificata una dose ufficiale per questa malattia — chiedi all'ufficio agricolo locale prima di spruzzare.", 'Mango___Cutting_Weevil': "Non è stata ancora verificata una dose ufficiale per questa malattia — chiedi all'ufficio agricolo locale prima di spruzzare.", 'Mango___Die_Back': "Non è stata verificata una dose di spruzzo — solo una vecchia prova. Pota circa 7 cm sotto la parte infetta e applica spray a base di rame. Chiedi all'ufficio agricolo prima di spruzzare.", 'Mango___Gall_Midge': "Non è stata ancora verificata una dose ufficiale per questa malattia — chiedi all'ufficio agricolo locale prima di spruzzare.", 'Mango___Powdery_Mildew': 'Spray: Sulphur 80% WDG, 1.875–2.50 kg per hectare in 750–1000 litres of water (Pakistan-registered label).', 'Mango___Sooty_Mould': "Non è stata ancora verificata una dose ufficiale per questa malattia — chiedi all'ufficio agricolo locale prima di spruzzare.", 'Banana___Sigatoka': "Non è stata ancora verificata una dose ufficiale per questa malattia — chiedi all'ufficio agricolo locale prima di spruzzare.", 'Banana___Xanthomonas': "Non esiste una cura chimica per questa malattia. Taglia e rimuovi il fusto malato a livello del suolo, disinfetta gli attrezzi con il fuoco o un disinfettante prima di ogni taglio e rimuovi il bocciolo maschile con un bastone forcuto. Usa materiale di piantagione sano e privo di malattie. Chiedi all'ufficio agricolo.", 'Sugarcane___Banded_Chlorosis': 'Questo è un danno da freddo, non una malattia — non serve spruzzare. Le bande chiare non danneggiano seriamente la pianta.', 'Sugarcane___Brown_Spot': "Non è stata ancora verificata una dose ufficiale per questa malattia — chiedi all'ufficio agricolo locale prima di spruzzare.", 'Sugarcane___Brown_Rust': "Non è stata ancora verificata una dose ufficiale per questa malattia — chiedi all'ufficio agricolo locale prima di spruzzare.", 'Sugarcane___Grassy_Shoot': "Non esiste una cura chimica per questa malattia. Prima della semina, immergi le talee in acqua calda a 52°C per 18 minuti, usa seme sano e privo di malattie, estirpa e brucia i cespi malati. Non tenere il ricaccio di una coltura malata. Chiedi all'ufficio agricolo.", 'Sugarcane___Pokkah_Boeng': "Non è stata verificata una dose fogliare. Prima della semina, immergi le talee in acqua calda a 52°C per 18 minuti e usa talee sane. Per il trattamento chimico delle talee, chiedi all'ufficio agricolo il prodotto attualmente registrato — i vecchi prodotti potrebbero non essere più registrati.", 'Sugarcane___Sett_Rot': "Prima della semina, immergi le talee in acqua calda a 52°C per 18 minuti e usa talee sane da campi privi di malattie. Per il trattamento chimico delle talee, chiedi all'ufficio agricolo il prodotto attualmente registrato.", 'Sugarcane___Smut': "Prima della semina, immergi le talee in acqua calda a 52°C per 18 minuti e usa talee sane. Pianta varietà resistenti al carbone, estirpa regolarmente i cespi malati e non tenere il ricaccio di una coltura malata. Per il trattamento chimico delle talee, chiedi all'ufficio agricolo il prodotto attualmente registrato.", 'Sugarcane___Viral_Disease': "Non esiste una cura chimica per le malattie da virus. Usa seme sano e privo di virus, coltiva varietà resistenti, estirpa le piante malate e controlla gli afidi che diffondono il virus. Chiedi all'ufficio agricolo.", 'Sugarcane___Yellow_Leaf': "Non esiste una cura chimica per questa malattia da virus. Usa seme privo di malattie e varietà resistenti, controlla gli afidi e togli le foglie vecchie e secche. Chiedi all'ufficio agricolo.", 'Cotton___Leaf_curl': "Non esiste una cura chimica per questo virus. Controlla la mosca bianca (l'insetto che lo diffonde), elimina le erbacce e le piante malate e usa varietà resistenti. Chiedi all'ufficio agricolo.", 'Orange___Haunglongbing_(Citrus_greening)': "Non esiste una cura per il greening degli agrumi. Controlla la psilla (l'insetto che lo diffonde), pianta solo alberi sani da vivaio e rimuovi gli alberi molto malati. Chiedi all'ufficio agricolo."},
-    "de": {'Tomato___Early_blight': 'Spray: Propineb 500 g per acre (PARC Handbook 2018). Also: difenoconazole 160 ml per acre, or 0.5 ml per litre of water (product label).', 'Tomato___Late_blight': 'Spray: Iprovalicarb + propineb 500 g per acre (PARC Handbook 2018). Also: mancozeb + cymoxanil 600 g per acre, or chlorothalonil + metalaxyl 250 g per acre.', 'Potato___Early_blight': 'Spray: Propineb 500 g per acre (PARC Handbook 2018). Also: metiram + pyraclostrobin 300 g per acre, or difenoconazole 120–160 ml per acre.', 'Potato___Late_blight': 'Spray: Iprovalicarb + propineb 500 g per acre (PARC Handbook 2018). Also: mancozeb + cymoxanil 600 g per acre, chlorothalonil + metalaxyl 250 g per acre, or mancozeb 800 g per acre.', 'Corn_(maize)___Northern_Leaf_Blight': "Spray: Chlorothalonil 2–2.5 g per litre of water (PARC Handbook 2018, listed as 'Maize Leaf Blight').", 'Wheat___Leaf_rust': 'Spray: Propiconazole 200 ml per acre (PARC Handbook 2018). Also: triadimefon 400 g per acre.', 'Wheat___Yellow_rust': 'Spray: Tebuconazole 120 ml per acre (PARC Handbook 2018).', 'Rice___Bacterial_blight': 'Spray: Copper oxychloride 250 g per acre (AARI Faisalabad disease chart).', 'Rice___Brown_spot': 'Spray: Sulphur 1,000 g per acre (product label). Also: difenoconazole + propiconazole 120 g per acre (PARC Handbook 2018).', 'Rice___Leaf_blast': 'Spray: Tricyclazole 120 g per acre (PARC Handbook 2018). Also: tebuconazole + trifloxystrobin 65 g per acre, or difenoconazole 125 ml per acre.', 'Tomato___Bacterial_spot': 'Für diese Krankheit wurde keine offizielle pakistanische Dosis gefunden — fragen Sie vor dem Sprühen Ihr Landwirtschaftsamt.', 'Tomato___Leaf_Mold': 'Für diese Krankheit wurde keine offizielle pakistanische Dosis gefunden — fragen Sie vor dem Sprühen Ihr Landwirtschaftsamt.', 'Tomato___Septoria_leaf_spot': 'Für diese Krankheit wurde keine offizielle pakistanische Dosis gefunden — fragen Sie vor dem Sprühen Ihr Landwirtschaftsamt.', 'Corn_(maize)___Common_rust': 'Für diese Krankheit wurde keine offizielle pakistanische Dosis gefunden — fragen Sie vor dem Sprühen Ihr Landwirtschaftsamt.', 'Pepper,_bell___Bacterial_spot': 'Für diese Krankheit wurde keine offizielle pakistanische Dosis gefunden — fragen Sie vor dem Sprühen Ihr Landwirtschaftsamt.', 'Wheat___Powdery_mildew': 'Für diese Krankheit wurde keine offizielle pakistanische Dosis gefunden — fragen Sie vor dem Sprühen Ihr Landwirtschaftsamt.', 'Wheat___Septoria': 'Für diese Krankheit wurde keine offizielle pakistanische Dosis gefunden — fragen Sie vor dem Sprühen Ihr Landwirtschaftsamt.', 'Mango___Anthracnose': 'Spray: Copper oxychloride 50% WG, 120 g per 100 litres of water (Pakistan-registered label CIR-196311/2021). Wait 10 days after the last spray before picking fruit.', 'Mango___Bacterial_Canker': 'Für diese Krankheit wurde noch keine offizielle Dosis geprüft — fragen Sie vor dem Sprühen Ihr Landwirtschaftsamt.', 'Mango___Cutting_Weevil': 'Für diese Krankheit wurde noch keine offizielle Dosis geprüft — fragen Sie vor dem Sprühen Ihr Landwirtschaftsamt.', 'Mango___Die_Back': 'Keine Sprühdosis verifiziert — nur ein alter Versuch. Schneiden Sie etwa 7 cm unterhalb der befallenen Stelle ab und sprühen Sie Kupfer. Fragen Sie vor dem Sprühen Ihr Landwirtschaftsamt.', 'Mango___Gall_Midge': 'Für diese Krankheit wurde noch keine offizielle Dosis geprüft — fragen Sie vor dem Sprühen Ihr Landwirtschaftsamt.', 'Mango___Powdery_Mildew': 'Spray: Sulphur 80% WDG, 1.875–2.50 kg per hectare in 750–1000 litres of water (Pakistan-registered label).', 'Mango___Sooty_Mould': 'Für diese Krankheit wurde noch keine offizielle Dosis geprüft — fragen Sie vor dem Sprühen Ihr Landwirtschaftsamt.', 'Banana___Sigatoka': 'Für diese Krankheit wurde noch keine offizielle Dosis geprüft — fragen Sie vor dem Sprühen Ihr Landwirtschaftsamt.', 'Banana___Xanthomonas': 'Es gibt kein chemisches Heilmittel gegen diese Krankheit. Schneiden und entfernen Sie den kranken Stamm auf Bodenhöhe, desinfizieren Sie die Werkzeuge vor jedem Schnitt mit Feuer oder Desinfektionsmittel und entfernen Sie die männliche Blüte mit einem gegabelten Stock. Verwenden Sie gesundes, krankheitsfreies Pflanzmaterial. Fragen Sie Ihr Landwirtschaftsamt.', 'Sugarcane___Banded_Chlorosis': 'Dies ist ein Kälteschaden, keine Krankheit — kein Sprühen nötig. Die blassen Streifen schaden der Pflanze nicht ernsthaft.', 'Sugarcane___Brown_Spot': 'Für diese Krankheit wurde noch keine offizielle Dosis geprüft — fragen Sie vor dem Sprühen Ihr Landwirtschaftsamt.', 'Sugarcane___Brown_Rust': 'Für diese Krankheit wurde noch keine offizielle Dosis geprüft — fragen Sie vor dem Sprühen Ihr Landwirtschaftsamt.', 'Sugarcane___Grassy_Shoot': 'Es gibt kein chemisches Heilmittel gegen diese Krankheit. Tauchen Sie die Stecklinge vor der Aussaat 18 Minuten in heißes Wasser von 52°C, verwenden Sie gesundes, krankheitsfreies Saatgut und reißen Sie kranke Horste aus und verbrennen Sie sie. Lassen Sie keinen Nachwuchs einer kranken Kultur stehen. Fragen Sie Ihr Landwirtschaftsamt.', 'Sugarcane___Pokkah_Boeng': 'Keine Blatt-Sprühdosis verifiziert. Tauchen Sie die Stecklinge vor der Aussaat 18 Minuten in heißes Wasser von 52°C und verwenden Sie gesunde Stecklinge. Fragen Sie für die chemische Stecklingsbehandlung Ihr Landwirtschaftsamt nach dem derzeit zugelassenen Produkt — alte Mittel sind möglicherweise nicht mehr zugelassen.', 'Sugarcane___Sett_Rot': 'Tauchen Sie die Stecklinge vor der Aussaat 18 Minuten in heißes Wasser von 52°C und verwenden Sie gesunde Stecklinge aus krankheitsfreien Feldern. Fragen Sie für die chemische Stecklingsbehandlung Ihr Landwirtschaftsamt nach dem derzeit zugelassenen Produkt.', 'Sugarcane___Smut': 'Tauchen Sie die Stecklinge vor der Aussaat 18 Minuten in heißes Wasser von 52°C und verwenden Sie gesunde Stecklinge. Pflanzen Sie brandresistente Sorten, reißen Sie kranke Horste regelmäßig aus und lassen Sie keinen Nachwuchs einer kranken Kultur stehen. Fragen Sie für die chemische Stecklingsbehandlung Ihr Landwirtschaftsamt nach dem derzeit zugelassenen Produkt.', 'Sugarcane___Viral_Disease': 'Es gibt kein chemisches Heilmittel gegen Viruskrankheiten. Verwenden Sie gesundes, virusfreies Saatgut, bauen Sie resistente Sorten an, reißen Sie kranke Pflanzen aus und bekämpfen Sie die Blattläuse, die das Virus übertragen. Fragen Sie Ihr Landwirtschaftsamt.', 'Sugarcane___Yellow_Leaf': 'Es gibt kein chemisches Heilmittel gegen diese Viruskrankheit. Verwenden Sie krankheitsfreies Saatgut und resistente Sorten, bekämpfen Sie Blattläuse und entfernen Sie alte, trockene Blätter. Fragen Sie Ihr Landwirtschaftsamt.', 'Cotton___Leaf_curl': 'Es gibt kein chemisches Heilmittel gegen dieses Virus. Bekämpfen Sie die Weiße Fliege (das übertragende Insekt), entfernen Sie Unkraut und kranke Pflanzen und verwenden Sie resistente Sorten. Fragen Sie Ihr Landwirtschaftsamt.', 'Orange___Haunglongbing_(Citrus_greening)': 'Es gibt kein Heilmittel gegen Citrus-Greening. Bekämpfen Sie die Psyllide (das übertragende Insekt), pflanzen Sie nur gesunde Bäume und entfernen Sie stark befallene Bäume. Fragen Sie Ihr Landwirtschaftsamt.'},
-    "zh": {'Tomato___Early_blight': 'Spray: Propineb 500 g per acre (PARC Handbook 2018). Also: difenoconazole 160 ml per acre, or 0.5 ml per litre of water (product label).', 'Tomato___Late_blight': 'Spray: Iprovalicarb + propineb 500 g per acre (PARC Handbook 2018). Also: mancozeb + cymoxanil 600 g per acre, or chlorothalonil + metalaxyl 250 g per acre.', 'Potato___Early_blight': 'Spray: Propineb 500 g per acre (PARC Handbook 2018). Also: metiram + pyraclostrobin 300 g per acre, or difenoconazole 120–160 ml per acre.', 'Potato___Late_blight': 'Spray: Iprovalicarb + propineb 500 g per acre (PARC Handbook 2018). Also: mancozeb + cymoxanil 600 g per acre, chlorothalonil + metalaxyl 250 g per acre, or mancozeb 800 g per acre.', 'Corn_(maize)___Northern_Leaf_Blight': "Spray: Chlorothalonil 2–2.5 g per litre of water (PARC Handbook 2018, listed as 'Maize Leaf Blight').", 'Wheat___Leaf_rust': 'Spray: Propiconazole 200 ml per acre (PARC Handbook 2018). Also: triadimefon 400 g per acre.', 'Wheat___Yellow_rust': 'Spray: Tebuconazole 120 ml per acre (PARC Handbook 2018).', 'Rice___Bacterial_blight': 'Spray: Copper oxychloride 250 g per acre (AARI Faisalabad disease chart).', 'Rice___Brown_spot': 'Spray: Sulphur 1,000 g per acre (product label). Also: difenoconazole + propiconazole 120 g per acre (PARC Handbook 2018).', 'Rice___Leaf_blast': 'Spray: Tricyclazole 120 g per acre (PARC Handbook 2018). Also: tebuconazole + trifloxystrobin 65 g per acre, or difenoconazole 125 ml per acre.', 'Tomato___Bacterial_spot': '未找到针对该病害的巴基斯坦官方用药剂量——喷药前请咨询当地农业部门。', 'Tomato___Leaf_Mold': '未找到针对该病害的巴基斯坦官方用药剂量——喷药前请咨询当地农业部门。', 'Tomato___Septoria_leaf_spot': '未找到针对该病害的巴基斯坦官方用药剂量——喷药前请咨询当地农业部门。', 'Corn_(maize)___Common_rust': '未找到针对该病害的巴基斯坦官方用药剂量——喷药前请咨询当地农业部门。', 'Pepper,_bell___Bacterial_spot': '未找到针对该病害的巴基斯坦官方用药剂量——喷药前请咨询当地农业部门。', 'Wheat___Powdery_mildew': '未找到针对该病害的巴基斯坦官方用药剂量——喷药前请咨询当地农业部门。', 'Wheat___Septoria': '未找到针对该病害的巴基斯坦官方用药剂量——喷药前请咨询当地农业部门。', 'Mango___Anthracnose': 'Spray: Copper oxychloride 50% WG, 120 g per 100 litres of water (Pakistan-registered label CIR-196311/2021). Wait 10 days after the last spray before picking fruit.', 'Mango___Bacterial_Canker': '尚未核实针对该病害的官方用药剂量——喷药前请咨询当地农业部门。', 'Mango___Cutting_Weevil': '尚未核实针对该病害的官方用药剂量——喷药前请咨询当地农业部门。', 'Mango___Die_Back': '尚未核实喷药剂量——仅有旧试验。请在感染部位下方约7厘米处修剪，并喷洒铜制剂。喷药前请咨询当地农业部门。', 'Mango___Gall_Midge': '尚未核实针对该病害的官方用药剂量——喷药前请咨询当地农业部门。', 'Mango___Powdery_Mildew': 'Spray: Sulphur 80% WDG, 1.875–2.50 kg per hectare in 750–1000 litres of water (Pakistan-registered label).', 'Mango___Sooty_Mould': '尚未核实针对该病害的官方用药剂量——喷药前请咨询当地农业部门。', 'Banana___Sigatoka': '尚未核实针对该病害的官方用药剂量——喷药前请咨询当地农业部门。', 'Banana___Xanthomonas': '这种病没有化学治疗方法。请在地面处切除并移除病茎，每次切割前用火或消毒剂清洁工具，用叉形木棍去除雄花芽。使用干净无病的种植材料。请咨询当地农业部门。', 'Sugarcane___Banded_Chlorosis': '这是冻害，不是病害——无需喷药。浅色条纹不会严重损害植株。', 'Sugarcane___Brown_Spot': '尚未核实针对该病害的官方用药剂量——喷药前请咨询当地农业部门。', 'Sugarcane___Brown_Rust': '尚未核实针对该病害的官方用药剂量——喷药前请咨询当地农业部门。', 'Sugarcane___Grassy_Shoot': '这种病没有化学治疗方法。播种前将种茎浸泡在52°C热水中18分钟，使用健康无病的种子，拔除并烧毁病丛。不要保留病株的宿根。请咨询当地农业部门。', 'Sugarcane___Pokkah_Boeng': '尚未核实叶面喷药剂量。播种前将种茎浸泡在52°C热水中18分钟，并使用健康种茎。化学浸种请向当地农业部门咨询当前登记的产品——旧药可能已不再登记。', 'Sugarcane___Sett_Rot': '播种前将种茎浸泡在52°C热水中18分钟，并使用来自无病田块的健康种茎。化学浸种请向当地农业部门咨询当前登记的产品。', 'Sugarcane___Smut': '播种前将种茎浸泡在52°C热水中18分钟，并使用健康种茎。种植抗黑穗病品种，定期拔除病丛，不要保留病株的宿根。化学浸种请向当地农业部门咨询当前登记的产品。', 'Sugarcane___Viral_Disease': '病毒病没有化学治疗方法。请使用健康无病毒的种子，种植抗病品种，拔除病株，并防治传播病毒的蚜虫。请咨询当地农业部门。', 'Sugarcane___Yellow_Leaf': '这种病毒病没有化学治疗方法。请使用无病种子和抗病品种，防治蚜虫，并剥除老干叶。请咨询当地农业部门。', 'Cotton___Leaf_curl': '这种病毒没有化学治疗方法。请防治传播它的粉虱，清除杂草和病株，并使用抗病品种。请咨询当地农业部门。', 'Orange___Haunglongbing_(Citrus_greening)': '柑橘黄龙病无法治愈。请防治传播它的木虱，只种植健康的苗木，并移除严重病树。请咨询当地农业部门。'},
-    "ar": {'Tomato___Early_blight': 'Spray: Propineb 500 g per acre (PARC Handbook 2018). Also: difenoconazole 160 ml per acre, or 0.5 ml per litre of water (product label).', 'Tomato___Late_blight': 'Spray: Iprovalicarb + propineb 500 g per acre (PARC Handbook 2018). Also: mancozeb + cymoxanil 600 g per acre, or chlorothalonil + metalaxyl 250 g per acre.', 'Potato___Early_blight': 'Spray: Propineb 500 g per acre (PARC Handbook 2018). Also: metiram + pyraclostrobin 300 g per acre, or difenoconazole 120–160 ml per acre.', 'Potato___Late_blight': 'Spray: Iprovalicarb + propineb 500 g per acre (PARC Handbook 2018). Also: mancozeb + cymoxanil 600 g per acre, chlorothalonil + metalaxyl 250 g per acre, or mancozeb 800 g per acre.', 'Corn_(maize)___Northern_Leaf_Blight': "Spray: Chlorothalonil 2–2.5 g per litre of water (PARC Handbook 2018, listed as 'Maize Leaf Blight').", 'Wheat___Leaf_rust': 'Spray: Propiconazole 200 ml per acre (PARC Handbook 2018). Also: triadimefon 400 g per acre.', 'Wheat___Yellow_rust': 'Spray: Tebuconazole 120 ml per acre (PARC Handbook 2018).', 'Rice___Bacterial_blight': 'Spray: Copper oxychloride 250 g per acre (AARI Faisalabad disease chart).', 'Rice___Brown_spot': 'Spray: Sulphur 1,000 g per acre (product label). Also: difenoconazole + propiconazole 120 g per acre (PARC Handbook 2018).', 'Rice___Leaf_blast': 'Spray: Tricyclazole 120 g per acre (PARC Handbook 2018). Also: tebuconazole + trifloxystrobin 65 g per acre, or difenoconazole 125 ml per acre.', 'Tomato___Bacterial_spot': 'لم يتم العثور على جرعة رسمية باكستانية لهذا المرض — اسأل مكتب الزراعة المحلي قبل الرش.', 'Tomato___Leaf_Mold': 'لم يتم العثور على جرعة رسمية باكستانية لهذا المرض — اسأل مكتب الزراعة المحلي قبل الرش.', 'Tomato___Septoria_leaf_spot': 'لم يتم العثور على جرعة رسمية باكستانية لهذا المرض — اسأل مكتب الزراعة المحلي قبل الرش.', 'Corn_(maize)___Common_rust': 'لم يتم العثور على جرعة رسمية باكستانية لهذا المرض — اسأل مكتب الزراعة المحلي قبل الرش.', 'Pepper,_bell___Bacterial_spot': 'لم يتم العثور على جرعة رسمية باكستانية لهذا المرض — اسأل مكتب الزراعة المحلي قبل الرش.', 'Wheat___Powdery_mildew': 'لم يتم العثور على جرعة رسمية باكستانية لهذا المرض — اسأل مكتب الزراعة المحلي قبل الرش.', 'Wheat___Septoria': 'لم يتم العثور على جرعة رسمية باكستانية لهذا المرض — اسأل مكتب الزراعة المحلي قبل الرش.', 'Mango___Anthracnose': 'Spray: Copper oxychloride 50% WG, 120 g per 100 litres of water (Pakistan-registered label CIR-196311/2021). Wait 10 days after the last spray before picking fruit.', 'Mango___Bacterial_Canker': 'لم يتم التحقق بعد من جرعة رسمية لهذا المرض — اسأل مكتب الزراعة المحلي قبل الرش.', 'Mango___Cutting_Weevil': 'لم يتم التحقق بعد من جرعة رسمية لهذا المرض — اسأل مكتب الزراعة المحلي قبل الرش.', 'Mango___Die_Back': 'لم يتم التحقق من جرعة رش — توجد تجربة قديمة فقط. قم بتقليم حوالي 7 سم أسفل الجزء المصاب ورش مبيدًا نحاسيًا. اسأل مكتب الزراعة المحلي قبل الرش.', 'Mango___Gall_Midge': 'لم يتم التحقق بعد من جرعة رسمية لهذا المرض — اسأل مكتب الزراعة المحلي قبل الرش.', 'Mango___Powdery_Mildew': 'Spray: Sulphur 80% WDG, 1.875–2.50 kg per hectare in 750–1000 litres of water (Pakistan-registered label).', 'Mango___Sooty_Mould': 'لم يتم التحقق بعد من جرعة رسمية لهذا المرض — اسأل مكتب الزراعة المحلي قبل الرش.', 'Banana___Sigatoka': 'لم يتم التحقق بعد من جرعة رسمية لهذا المرض — اسأل مكتب الزراعة المحلي قبل الرش.', 'Banana___Xanthomonas': 'لا يوجد علاج كيميائي لهذا المرض. اقطع وأزل الساق المريضة عند مستوى التربة، ونظف أدوات القطع بالنار أو بمطهر قبل كل قطعة، وأزل البرعم الذكري بعصا متشعبة. استخدم مواد زراعة نظيفة وخالية من الأمراض. اسأل مكتب الزراعة المحلي.', 'Sugarcane___Banded_Chlorosis': 'هذا ضرر من البرد وليس مرضًا — لا حاجة للرش. الخطوط الشاحبة لا تضر النبات بشكل خطير.', 'Sugarcane___Brown_Spot': 'لم يتم التحقق بعد من جرعة رسمية لهذا المرض — اسأل مكتب الزراعة المحلي قبل الرش.', 'Sugarcane___Brown_Rust': 'لم يتم التحقق بعد من جرعة رسمية لهذا المرض — اسأل مكتب الزراعة المحلي قبل الرش.', 'Sugarcane___Grassy_Shoot': 'لا يوجد علاج كيميائي لهذا المرض. قبل الزراعة، انقع العقل في ماء ساخن بدرجة 52 مئوية لمدة 18 دقيقة، واستخدم بذورًا سليمة خالية من الأمراض، واقتلع الكتل المريضة واحرقها. لا تحتفظ بنمو محصول مريض. اسأل مكتب الزراعة المحلي.', 'Sugarcane___Pokkah_Boeng': 'لم يتم التحقق من جرعة رش ورقي. قبل الزراعة، انقع العقل في ماء ساخن بدرجة 52 مئوية لمدة 18 دقيقة واستخدم عقلًا سليمة. بالمعالجة الكيميائية للعقل، اسأل مكتب الزراعة المحلي عن المنتج المسجل حاليًا — فقد لا تكون المنتجات القديمة مسجلة بعد الآن.', 'Sugarcane___Sett_Rot': 'قبل الزراعة، انقع العقل في ماء ساخن بدرجة 52 مئوية لمدة 18 دقيقة واستخدم عقلًا سليمة من حقول خالية من الأمراض. بالمعالجة الكيميائية للعقل، اسأل مكتب الزراعة المحلي عن المنتج المسجل حاليًا.', 'Sugarcane___Smut': 'قبل الزراعة، انقع العقل في ماء ساخن بدرجة 52 مئوية لمدة 18 دقيقة واستخدم عقلًا سليمة. ازرع أصنافًا مقاومة للتفحم، واقتلع الكتل المريضة بانتظام، ولا تحتفظ بنمو محصول مريض. بالمعالجة الكيميائية للعقل، اسأل مكتب الزراعة المحلي عن المنتج المسجل حاليًا.', 'Sugarcane___Viral_Disease': 'لا يوجد علاج كيميائي لأمراض الفيروسات. استخدم بذورًا سليمة خالية من الفيروسات، وازرع أصنافًا مقاومة، واقتلع النباتات المريضة، وكافح حشرات المن التي تنقل الفيروس. اسأل مكتب الزراعة المحلي.', 'Sugarcane___Yellow_Leaf': 'لا يوجد علاج كيميائي لهذا المرض الفيروسي. استخدم بذورًا خالية من الأمراض وأصنافًا مقاومة، وكافح حشرات المن، وأزل الأوراق القديمة الجافة. اسأل مكتب الزراعة المحلي.', 'Cotton___Leaf_curl': 'لا يوجد علاج كيميائي لهذا الفيروس. كافح الذبابة البيضاء (الحشرة الناقلة)، وأزل الأعشاب الضارة والنباتات المريضة، واستخدم أصنافًا مقاومة. اسأل مكتب الزراعة المحلي.', 'Orange___Haunglongbing_(Citrus_greening)': 'لا يوجد علاج لتخضير الحمضيات. كافح حشرة بسيلا الحمضيات الناقلة، وازرع أشجارًا سليمة فقط، وأزل الأشجار المريضة بشدة. اسأل مكتب الزراعة المحلي.'},
+    "ko": {'Tomato___Early_blight': 'Spray: Propineb 500 g per acre (PARC Handbook 2018). Also: difenoconazole 160 ml per acre, or 0.5 ml per litre of water (product label).', 'Tomato___Late_blight': 'Spray: Iprovalicarb + propineb 500 g per acre (PARC Handbook 2018). Also: mancozeb + cymoxanil 600 g per acre, or chlorothalonil + metalaxyl 250 g per acre.', 'Potato___Early_blight': 'Spray: Propineb 500 g per acre (PARC Handbook 2018). Also: metiram + pyraclostrobin 300 g per acre, or difenoconazole 120–160 ml per acre.', 'Potato___Late_blight': 'Spray: Iprovalicarb + propineb 500 g per acre (PARC Handbook 2018). Also: mancozeb + cymoxanil 600 g per acre, chlorothalonil + metalaxyl 250 g per acre, or mancozeb 800 g per acre.', 'Corn_(maize)___Northern_Leaf_Blight': "Spray: Chlorothalonil 2–2.5 g per litre of water (PARC Handbook 2018, listed as 'Maize Leaf Blight').", 'Wheat___Leaf_rust': 'Spray: Propiconazole 200 ml per acre (PARC Handbook 2018). Also: triadimefon 400 g per acre.', 'Wheat___Yellow_rust': 'Spray: Tebuconazole 120 ml per acre (PARC Handbook 2018).', 'Rice___Bacterial_blight': 'Spray: Copper oxychloride 250 g per acre (AARI Faisalabad disease chart).', 'Rice___Brown_spot': 'Spray: Sulphur 1,000 g per acre (product label). Also: difenoconazole + propiconazole 120 g per acre (PARC Handbook 2018).', 'Rice___Leaf_blast': 'Spray: Tricyclazole 120 g per acre (PARC Handbook 2018). Also: tebuconazole + trifloxystrobin 65 g per acre, or difenoconazole 125 ml per acre.', 'Tomato___Bacterial_spot': '이 병에 대한 파키스탄 공식 권장량이 없습니다. 살포 전에 지역 농업 사무소에 문의하세요.', 'Tomato___Leaf_Mold': '이 병에 대한 파키스탄 공식 권장량이 없습니다. 살포 전에 지역 농업 사무소에 문의하세요.', 'Tomato___Septoria_leaf_spot': '이 병에 대한 파키스탄 공식 권장량이 없습니다. 살포 전에 지역 농업 사무소에 문의하세요.', 'Corn_(maize)___Common_rust': '이 병에 대한 파키스탄 공식 권장량이 없습니다. 살포 전에 지역 농업 사무소에 문의하세요.', 'Pepper,_bell___Bacterial_spot': '이 병에 대한 파키스탄 공식 권장량이 없습니다. 살포 전에 지역 농업 사무소에 문의하세요.', 'Wheat___Powdery_mildew': '이 병에 대한 파키스탄 공식 권장량이 없습니다. 살포 전에 지역 농업 사무소에 문의하세요.', 'Wheat___Septoria': '이 병에 대한 파키스탄 공식 권장량이 없습니다. 살포 전에 지역 농업 사무소에 문의하세요.', 'Mango___Anthracnose': 'Spray: Copper oxychloride 50% WG, 120 g per 100 litres of water (Pakistan-registered label CIR-196311/2021). Wait 10 days after the last spray before picking fruit.', 'Mango___Bacterial_Canker': '이 병에 대한 공식 권장량을 아직 확인하지 않았습니다. 살포 전에 지역 농업 사무소에 문의하세요.', 'Mango___Cutting_Weevil': '이 병에 대한 공식 권장량을 아직 확인하지 않았습니다. 살포 전에 지역 농업 사무소에 문의하세요.', 'Mango___Die_Back': '검증된 살포량이 없습니다. 감염 부위 아래 약 7cm를 잘라내고 구리 살균제를 살포하세요. 살포 전에 지역 농업 사무소에 문의하세요.', 'Mango___Gall_Midge': '이 병에 대한 공식 권장량을 아직 확인하지 않았습니다. 살포 전에 지역 농업 사무소에 문의하세요.', 'Mango___Powdery_Mildew': 'Spray: Sulphur 80% WDG, 1.875–2.50 kg per hectare in 750–1000 litres of water (Pakistan-registered label).', 'Mango___Sooty_Mould': '이 병에 대한 공식 권장량을 아직 확인하지 않았습니다. 살포 전에 지역 농업 사무소에 문의하세요.', 'Banana___Sigatoka': '이 병에 대한 공식 권장량을 아직 확인하지 않았습니다. 살포 전에 지역 농업 사무소에 문의하세요.', 'Guava___Anthracnose': '이 병에 대한 공식 권장량을 아직 확인하지 않았습니다. 살포 전에 지역 농업 사무소에 문의하세요.', 'Guava___Canker': '이 병에 대한 공식 권장량을 아직 확인하지 않았습니다. 살포 전에 지역 농업 사무소에 문의하세요.', 'Guava___Dot': '이 병에 대한 공식 권장량을 아직 확인하지 않았습니다. 살포 전에 지역 농업 사무소에 문의하세요.', 'Guava___Rust': '이 병에 대한 공식 권장량을 아직 확인하지 않았습니다. 살포 전에 지역 농업 사무소에 문의하세요.', 'Banana___Xanthomonas': '이 병에는 치료제가 없습니다. 병든 줄기를 땅 표면에서 잘라 제거하고, 자를 때마다 도구를 불이나 소독제로 소독하며, 수꽃은 포크 모양 막대로 제거하세요. 깨끗하고 병 없는 심기 재료를 사용하세요. 농업 사무소에 문의하세요.', 'Sugarcane___Banded_Chlorosis': '이것은 병이 아니라 추위로 인한 손상입니다. 살포가 필요 없습니다. 옴은 띠는 식물에 큰 해를 주지 않습니다.', 'Sugarcane___Brown_Spot': '이 병에 대한 공식 권장량을 아직 확인하지 않았습니다. 살포 전에 지역 농업 사무소에 문의하세요.', 'Sugarcane___Brown_Rust': '이 병에 대한 공식 권장량을 아직 확인하지 않았습니다. 살포 전에 지역 농업 사무소에 문의하세요.', 'Sugarcane___Grassy_Shoot': '이 병에는 치료제가 없습니다. 파종 전에 절편을 52°C의 뜨거운 물에 18분간 담그고, 건강한 무병 종자를 사용하며, 병든 포기들을 뽑아 태우세요. 병든 작물의 그루터기는 두지 마세요. 농업 사무소에 문의하세요.', 'Sugarcane___Pokkah_Boeng': '잎 살포량은 검증되지 않았습니다. 파종 전에 절편을 52°C의 뜨거운 물에 18분간 담그고 건강한 절편을 사용하세요. 화학 침지제는 현재 등록된 제품을 농업 사무소에 문의하세요. 오래된 약제는 더 이상 등록되지 않았을 수 있습니다.', 'Sugarcane___Sett_Rot': '파종 전에 절편을 52°C의 뜨거운 물에 18분간 담그고, 병 없는 밭에서 얻은 건강한 절편을 사용하세요. 화학 침지제는 현재 등록된 제품을 농업 사무소에 문의하세요.', 'Sugarcane___Smut': '파종 전에 절편을 52°C의 뜨거운 물에 18분간 담그고 건강한 절편을 사용하세요. 깬부기병 저항성 품종을 심고, 병든 포기를 정기적으로 뽑아내고, 병든 작물의 그루터기는 두지 마세요. 화학 침지제는 현재 등록된 제품을 농업 사무소에 문의하세요.', 'Sugarcane___Viral_Disease': '바이러스병에는 화학 치료제가 없습니다. 건강하고 바이러스 없는 종자를 사용하고, 저항성 품종을 재배하며, 병든 식물을 뽑아내고, 바이러스를 옮기는 진딧이를 방제하세요. 농업 사무소에 문의하세요.', 'Sugarcane___Yellow_Leaf': '이 바이러스병에는 화학 치료제가 없습니다. 무병 종자와 저항성 품종을 사용하고, 진딧이를 방제하며, 마른 잎을 떼어내세요. 농업 사무소에 문의하세요.', 'Cotton___Leaf_curl': '이 바이러스에는 치료제가 없습니다. 매개충(가루이)을 방제하고, 잡초와 병든 식물을 제거하며, 저항성 품종을 사용하세요. 농업 사무소에 문의하세요.', 'Orange___Haunglongbing_(Citrus_greening)': '감귤 녹화병에는 치료제가 없습니다. 매개충(감귤나무이)을 방제하고, 건강한 묘목만 심으며, 심하게 병든 나무는 제거하세요. 농업 사무소에 문의하세요.'},
+    "it": {'Tomato___Early_blight': 'Spray: Propineb 500 g per acre (PARC Handbook 2018). Also: difenoconazole 160 ml per acre, or 0.5 ml per litre of water (product label).', 'Tomato___Late_blight': 'Spray: Iprovalicarb + propineb 500 g per acre (PARC Handbook 2018). Also: mancozeb + cymoxanil 600 g per acre, or chlorothalonil + metalaxyl 250 g per acre.', 'Potato___Early_blight': 'Spray: Propineb 500 g per acre (PARC Handbook 2018). Also: metiram + pyraclostrobin 300 g per acre, or difenoconazole 120–160 ml per acre.', 'Potato___Late_blight': 'Spray: Iprovalicarb + propineb 500 g per acre (PARC Handbook 2018). Also: mancozeb + cymoxanil 600 g per acre, chlorothalonil + metalaxyl 250 g per acre, or mancozeb 800 g per acre.', 'Corn_(maize)___Northern_Leaf_Blight': "Spray: Chlorothalonil 2–2.5 g per litre of water (PARC Handbook 2018, listed as 'Maize Leaf Blight').", 'Wheat___Leaf_rust': 'Spray: Propiconazole 200 ml per acre (PARC Handbook 2018). Also: triadimefon 400 g per acre.', 'Wheat___Yellow_rust': 'Spray: Tebuconazole 120 ml per acre (PARC Handbook 2018).', 'Rice___Bacterial_blight': 'Spray: Copper oxychloride 250 g per acre (AARI Faisalabad disease chart).', 'Rice___Brown_spot': 'Spray: Sulphur 1,000 g per acre (product label). Also: difenoconazole + propiconazole 120 g per acre (PARC Handbook 2018).', 'Rice___Leaf_blast': 'Spray: Tricyclazole 120 g per acre (PARC Handbook 2018). Also: tebuconazole + trifloxystrobin 65 g per acre, or difenoconazole 125 ml per acre.', 'Tomato___Bacterial_spot': "Non è stata trovata una dose ufficiale pakistana per questa malattia — chiedi all'ufficio agricolo locale prima di spruzzare.", 'Tomato___Leaf_Mold': "Non è stata trovata una dose ufficiale pakistana per questa malattia — chiedi all'ufficio agricolo locale prima di spruzzare.", 'Tomato___Septoria_leaf_spot': "Non è stata trovata una dose ufficiale pakistana per questa malattia — chiedi all'ufficio agricolo locale prima di spruzzare.", 'Corn_(maize)___Common_rust': "Non è stata trovata una dose ufficiale pakistana per questa malattia — chiedi all'ufficio agricolo locale prima di spruzzare.", 'Pepper,_bell___Bacterial_spot': "Non è stata trovata una dose ufficiale pakistana per questa malattia — chiedi all'ufficio agricolo locale prima di spruzzare.", 'Wheat___Powdery_mildew': "Non è stata trovata una dose ufficiale pakistana per questa malattia — chiedi all'ufficio agricolo locale prima di spruzzare.", 'Wheat___Septoria': "Non è stata trovata una dose ufficiale pakistana per questa malattia — chiedi all'ufficio agricolo locale prima di spruzzare.", 'Mango___Anthracnose': 'Spray: Copper oxychloride 50% WG, 120 g per 100 litres of water (Pakistan-registered label CIR-196311/2021). Wait 10 days after the last spray before picking fruit.', 'Mango___Bacterial_Canker': "Non è stata ancora verificata una dose ufficiale per questa malattia — chiedi all'ufficio agricolo locale prima di spruzzare.", 'Mango___Cutting_Weevil': "Non è stata ancora verificata una dose ufficiale per questa malattia — chiedi all'ufficio agricolo locale prima di spruzzare.", 'Mango___Die_Back': "Non è stata verificata una dose di spruzzo — solo una vecchia prova. Pota circa 7 cm sotto la parte infetta e applica spray a base di rame. Chiedi all'ufficio agricolo prima di spruzzare.", 'Mango___Gall_Midge': "Non è stata ancora verificata una dose ufficiale per questa malattia — chiedi all'ufficio agricolo locale prima di spruzzare.", 'Mango___Powdery_Mildew': 'Spray: Sulphur 80% WDG, 1.875–2.50 kg per hectare in 750–1000 litres of water (Pakistan-registered label).', 'Mango___Sooty_Mould': "Non è stata ancora verificata una dose ufficiale per questa malattia — chiedi all'ufficio agricolo locale prima di spruzzare.", 'Banana___Sigatoka': "Non è stata ancora verificata una dose ufficiale per questa malattia — chiedi all'ufficio agricolo locale prima di spruzzare.", 'Guava___Anthracnose': "Non è stata ancora verificata una dose ufficiale per questa malattia — chiedi all'ufficio agricolo locale prima di spruzzare.", 'Guava___Canker': "Non è stata ancora verificata una dose ufficiale per questa malattia — chiedi all'ufficio agricolo locale prima di spruzzare.", 'Guava___Dot': "Non è stata ancora verificata una dose ufficiale per questa malattia — chiedi all'ufficio agricolo locale prima di spruzzare.", 'Guava___Rust': "Non è stata ancora verificata una dose ufficiale per questa malattia — chiedi all'ufficio agricolo locale prima di spruzzare.", 'Banana___Xanthomonas': "Non esiste una cura chimica per questa malattia. Taglia e rimuovi il fusto malato a livello del suolo, disinfetta gli attrezzi con il fuoco o un disinfettante prima di ogni taglio e rimuovi il bocciolo maschile con un bastone forcuto. Usa materiale di piantagione sano e privo di malattie. Chiedi all'ufficio agricolo.", 'Sugarcane___Banded_Chlorosis': 'Questo è un danno da freddo, non una malattia — non serve spruzzare. Le bande chiare non danneggiano seriamente la pianta.', 'Sugarcane___Brown_Spot': "Non è stata ancora verificata una dose ufficiale per questa malattia — chiedi all'ufficio agricolo locale prima di spruzzare.", 'Sugarcane___Brown_Rust': "Non è stata ancora verificata una dose ufficiale per questa malattia — chiedi all'ufficio agricolo locale prima di spruzzare.", 'Sugarcane___Grassy_Shoot': "Non esiste una cura chimica per questa malattia. Prima della semina, immergi le talee in acqua calda a 52°C per 18 minuti, usa seme sano e privo di malattie, estirpa e brucia i cespi malati. Non tenere il ricaccio di una coltura malata. Chiedi all'ufficio agricolo.", 'Sugarcane___Pokkah_Boeng': "Non è stata verificata una dose fogliare. Prima della semina, immergi le talee in acqua calda a 52°C per 18 minuti e usa talee sane. Per il trattamento chimico delle talee, chiedi all'ufficio agricolo il prodotto attualmente registrato — i vecchi prodotti potrebbero non essere più registrati.", 'Sugarcane___Sett_Rot': "Prima della semina, immergi le talee in acqua calda a 52°C per 18 minuti e usa talee sane da campi privi di malattie. Per il trattamento chimico delle talee, chiedi all'ufficio agricolo il prodotto attualmente registrato.", 'Sugarcane___Smut': "Prima della semina, immergi le talee in acqua calda a 52°C per 18 minuti e usa talee sane. Pianta varietà resistenti al carbone, estirpa regolarmente i cespi malati e non tenere il ricaccio di una coltura malata. Per il trattamento chimico delle talee, chiedi all'ufficio agricolo il prodotto attualmente registrato.", 'Sugarcane___Viral_Disease': "Non esiste una cura chimica per le malattie da virus. Usa seme sano e privo di virus, coltiva varietà resistenti, estirpa le piante malate e controlla gli afidi che diffondono il virus. Chiedi all'ufficio agricolo.", 'Sugarcane___Yellow_Leaf': "Non esiste una cura chimica per questa malattia da virus. Usa seme privo di malattie e varietà resistenti, controlla gli afidi e togli le foglie vecchie e secche. Chiedi all'ufficio agricolo.", 'Cotton___Leaf_curl': "Non esiste una cura chimica per questo virus. Controlla la mosca bianca (l'insetto che lo diffonde), elimina le erbacce e le piante malate e usa varietà resistenti. Chiedi all'ufficio agricolo.", 'Orange___Haunglongbing_(Citrus_greening)': "Non esiste una cura per il greening degli agrumi. Controlla la psilla (l'insetto che lo diffonde), pianta solo alberi sani da vivaio e rimuovi gli alberi molto malati. Chiedi all'ufficio agricolo."},
+    "de": {'Tomato___Early_blight': 'Spray: Propineb 500 g per acre (PARC Handbook 2018). Also: difenoconazole 160 ml per acre, or 0.5 ml per litre of water (product label).', 'Tomato___Late_blight': 'Spray: Iprovalicarb + propineb 500 g per acre (PARC Handbook 2018). Also: mancozeb + cymoxanil 600 g per acre, or chlorothalonil + metalaxyl 250 g per acre.', 'Potato___Early_blight': 'Spray: Propineb 500 g per acre (PARC Handbook 2018). Also: metiram + pyraclostrobin 300 g per acre, or difenoconazole 120–160 ml per acre.', 'Potato___Late_blight': 'Spray: Iprovalicarb + propineb 500 g per acre (PARC Handbook 2018). Also: mancozeb + cymoxanil 600 g per acre, chlorothalonil + metalaxyl 250 g per acre, or mancozeb 800 g per acre.', 'Corn_(maize)___Northern_Leaf_Blight': "Spray: Chlorothalonil 2–2.5 g per litre of water (PARC Handbook 2018, listed as 'Maize Leaf Blight').", 'Wheat___Leaf_rust': 'Spray: Propiconazole 200 ml per acre (PARC Handbook 2018). Also: triadimefon 400 g per acre.', 'Wheat___Yellow_rust': 'Spray: Tebuconazole 120 ml per acre (PARC Handbook 2018).', 'Rice___Bacterial_blight': 'Spray: Copper oxychloride 250 g per acre (AARI Faisalabad disease chart).', 'Rice___Brown_spot': 'Spray: Sulphur 1,000 g per acre (product label). Also: difenoconazole + propiconazole 120 g per acre (PARC Handbook 2018).', 'Rice___Leaf_blast': 'Spray: Tricyclazole 120 g per acre (PARC Handbook 2018). Also: tebuconazole + trifloxystrobin 65 g per acre, or difenoconazole 125 ml per acre.', 'Tomato___Bacterial_spot': 'Für diese Krankheit wurde keine offizielle pakistanische Dosis gefunden — fragen Sie vor dem Sprühen Ihr Landwirtschaftsamt.', 'Tomato___Leaf_Mold': 'Für diese Krankheit wurde keine offizielle pakistanische Dosis gefunden — fragen Sie vor dem Sprühen Ihr Landwirtschaftsamt.', 'Tomato___Septoria_leaf_spot': 'Für diese Krankheit wurde keine offizielle pakistanische Dosis gefunden — fragen Sie vor dem Sprühen Ihr Landwirtschaftsamt.', 'Corn_(maize)___Common_rust': 'Für diese Krankheit wurde keine offizielle pakistanische Dosis gefunden — fragen Sie vor dem Sprühen Ihr Landwirtschaftsamt.', 'Pepper,_bell___Bacterial_spot': 'Für diese Krankheit wurde keine offizielle pakistanische Dosis gefunden — fragen Sie vor dem Sprühen Ihr Landwirtschaftsamt.', 'Wheat___Powdery_mildew': 'Für diese Krankheit wurde keine offizielle pakistanische Dosis gefunden — fragen Sie vor dem Sprühen Ihr Landwirtschaftsamt.', 'Wheat___Septoria': 'Für diese Krankheit wurde keine offizielle pakistanische Dosis gefunden — fragen Sie vor dem Sprühen Ihr Landwirtschaftsamt.', 'Mango___Anthracnose': 'Spray: Copper oxychloride 50% WG, 120 g per 100 litres of water (Pakistan-registered label CIR-196311/2021). Wait 10 days after the last spray before picking fruit.', 'Mango___Bacterial_Canker': 'Für diese Krankheit wurde noch keine offizielle Dosis geprüft — fragen Sie vor dem Sprühen Ihr Landwirtschaftsamt.', 'Mango___Cutting_Weevil': 'Für diese Krankheit wurde noch keine offizielle Dosis geprüft — fragen Sie vor dem Sprühen Ihr Landwirtschaftsamt.', 'Mango___Die_Back': 'Keine Sprühdosis verifiziert — nur ein alter Versuch. Schneiden Sie etwa 7 cm unterhalb der befallenen Stelle ab und sprühen Sie Kupfer. Fragen Sie vor dem Sprühen Ihr Landwirtschaftsamt.', 'Mango___Gall_Midge': 'Für diese Krankheit wurde noch keine offizielle Dosis geprüft — fragen Sie vor dem Sprühen Ihr Landwirtschaftsamt.', 'Mango___Powdery_Mildew': 'Spray: Sulphur 80% WDG, 1.875–2.50 kg per hectare in 750–1000 litres of water (Pakistan-registered label).', 'Mango___Sooty_Mould': 'Für diese Krankheit wurde noch keine offizielle Dosis geprüft — fragen Sie vor dem Sprühen Ihr Landwirtschaftsamt.', 'Banana___Sigatoka': 'Für diese Krankheit wurde noch keine offizielle Dosis geprüft — fragen Sie vor dem Sprühen Ihr Landwirtschaftsamt.', 'Guava___Anthracnose': 'Für diese Krankheit wurde noch keine offizielle Dosis geprüft — fragen Sie vor dem Sprühen Ihr Landwirtschaftsamt.', 'Guava___Canker': 'Für diese Krankheit wurde noch keine offizielle Dosis geprüft — fragen Sie vor dem Sprühen Ihr Landwirtschaftsamt.', 'Guava___Dot': 'Für diese Krankheit wurde noch keine offizielle Dosis geprüft — fragen Sie vor dem Sprühen Ihr Landwirtschaftsamt.', 'Guava___Rust': 'Für diese Krankheit wurde noch keine offizielle Dosis geprüft — fragen Sie vor dem Sprühen Ihr Landwirtschaftsamt.', 'Banana___Xanthomonas': 'Es gibt kein chemisches Heilmittel gegen diese Krankheit. Schneiden und entfernen Sie den kranken Stamm auf Bodenhöhe, desinfizieren Sie die Werkzeuge vor jedem Schnitt mit Feuer oder Desinfektionsmittel und entfernen Sie die männliche Blüte mit einem gegabelten Stock. Verwenden Sie gesundes, krankheitsfreies Pflanzmaterial. Fragen Sie Ihr Landwirtschaftsamt.', 'Sugarcane___Banded_Chlorosis': 'Dies ist ein Kälteschaden, keine Krankheit — kein Sprühen nötig. Die blassen Streifen schaden der Pflanze nicht ernsthaft.', 'Sugarcane___Brown_Spot': 'Für diese Krankheit wurde noch keine offizielle Dosis geprüft — fragen Sie vor dem Sprühen Ihr Landwirtschaftsamt.', 'Sugarcane___Brown_Rust': 'Für diese Krankheit wurde noch keine offizielle Dosis geprüft — fragen Sie vor dem Sprühen Ihr Landwirtschaftsamt.', 'Sugarcane___Grassy_Shoot': 'Es gibt kein chemisches Heilmittel gegen diese Krankheit. Tauchen Sie die Stecklinge vor der Aussaat 18 Minuten in heißes Wasser von 52°C, verwenden Sie gesundes, krankheitsfreies Saatgut und reißen Sie kranke Horste aus und verbrennen Sie sie. Lassen Sie keinen Nachwuchs einer kranken Kultur stehen. Fragen Sie Ihr Landwirtschaftsamt.', 'Sugarcane___Pokkah_Boeng': 'Keine Blatt-Sprühdosis verifiziert. Tauchen Sie die Stecklinge vor der Aussaat 18 Minuten in heißes Wasser von 52°C und verwenden Sie gesunde Stecklinge. Fragen Sie für die chemische Stecklingsbehandlung Ihr Landwirtschaftsamt nach dem derzeit zugelassenen Produkt — alte Mittel sind möglicherweise nicht mehr zugelassen.', 'Sugarcane___Sett_Rot': 'Tauchen Sie die Stecklinge vor der Aussaat 18 Minuten in heißes Wasser von 52°C und verwenden Sie gesunde Stecklinge aus krankheitsfreien Feldern. Fragen Sie für die chemische Stecklingsbehandlung Ihr Landwirtschaftsamt nach dem derzeit zugelassenen Produkt.', 'Sugarcane___Smut': 'Tauchen Sie die Stecklinge vor der Aussaat 18 Minuten in heißes Wasser von 52°C und verwenden Sie gesunde Stecklinge. Pflanzen Sie brandresistente Sorten, reißen Sie kranke Horste regelmäßig aus und lassen Sie keinen Nachwuchs einer kranken Kultur stehen. Fragen Sie für die chemische Stecklingsbehandlung Ihr Landwirtschaftsamt nach dem derzeit zugelassenen Produkt.', 'Sugarcane___Viral_Disease': 'Es gibt kein chemisches Heilmittel gegen Viruskrankheiten. Verwenden Sie gesundes, virusfreies Saatgut, bauen Sie resistente Sorten an, reißen Sie kranke Pflanzen aus und bekämpfen Sie die Blattläuse, die das Virus übertragen. Fragen Sie Ihr Landwirtschaftsamt.', 'Sugarcane___Yellow_Leaf': 'Es gibt kein chemisches Heilmittel gegen diese Viruskrankheit. Verwenden Sie krankheitsfreies Saatgut und resistente Sorten, bekämpfen Sie Blattläuse und entfernen Sie alte, trockene Blätter. Fragen Sie Ihr Landwirtschaftsamt.', 'Cotton___Leaf_curl': 'Es gibt kein chemisches Heilmittel gegen dieses Virus. Bekämpfen Sie die Weiße Fliege (das übertragende Insekt), entfernen Sie Unkraut und kranke Pflanzen und verwenden Sie resistente Sorten. Fragen Sie Ihr Landwirtschaftsamt.', 'Orange___Haunglongbing_(Citrus_greening)': 'Es gibt kein Heilmittel gegen Citrus-Greening. Bekämpfen Sie die Psyllide (das übertragende Insekt), pflanzen Sie nur gesunde Bäume und entfernen Sie stark befallene Bäume. Fragen Sie Ihr Landwirtschaftsamt.'},
+    "zh": {'Tomato___Early_blight': 'Spray: Propineb 500 g per acre (PARC Handbook 2018). Also: difenoconazole 160 ml per acre, or 0.5 ml per litre of water (product label).', 'Tomato___Late_blight': 'Spray: Iprovalicarb + propineb 500 g per acre (PARC Handbook 2018). Also: mancozeb + cymoxanil 600 g per acre, or chlorothalonil + metalaxyl 250 g per acre.', 'Potato___Early_blight': 'Spray: Propineb 500 g per acre (PARC Handbook 2018). Also: metiram + pyraclostrobin 300 g per acre, or difenoconazole 120–160 ml per acre.', 'Potato___Late_blight': 'Spray: Iprovalicarb + propineb 500 g per acre (PARC Handbook 2018). Also: mancozeb + cymoxanil 600 g per acre, chlorothalonil + metalaxyl 250 g per acre, or mancozeb 800 g per acre.', 'Corn_(maize)___Northern_Leaf_Blight': "Spray: Chlorothalonil 2–2.5 g per litre of water (PARC Handbook 2018, listed as 'Maize Leaf Blight').", 'Wheat___Leaf_rust': 'Spray: Propiconazole 200 ml per acre (PARC Handbook 2018). Also: triadimefon 400 g per acre.', 'Wheat___Yellow_rust': 'Spray: Tebuconazole 120 ml per acre (PARC Handbook 2018).', 'Rice___Bacterial_blight': 'Spray: Copper oxychloride 250 g per acre (AARI Faisalabad disease chart).', 'Rice___Brown_spot': 'Spray: Sulphur 1,000 g per acre (product label). Also: difenoconazole + propiconazole 120 g per acre (PARC Handbook 2018).', 'Rice___Leaf_blast': 'Spray: Tricyclazole 120 g per acre (PARC Handbook 2018). Also: tebuconazole + trifloxystrobin 65 g per acre, or difenoconazole 125 ml per acre.', 'Tomato___Bacterial_spot': '未找到针对该病害的巴基斯坦官方用药剂量——喷药前请咨询当地农业部门。', 'Tomato___Leaf_Mold': '未找到针对该病害的巴基斯坦官方用药剂量——喷药前请咨询当地农业部门。', 'Tomato___Septoria_leaf_spot': '未找到针对该病害的巴基斯坦官方用药剂量——喷药前请咨询当地农业部门。', 'Corn_(maize)___Common_rust': '未找到针对该病害的巴基斯坦官方用药剂量——喷药前请咨询当地农业部门。', 'Pepper,_bell___Bacterial_spot': '未找到针对该病害的巴基斯坦官方用药剂量——喷药前请咨询当地农业部门。', 'Wheat___Powdery_mildew': '未找到针对该病害的巴基斯坦官方用药剂量——喷药前请咨询当地农业部门。', 'Wheat___Septoria': '未找到针对该病害的巴基斯坦官方用药剂量——喷药前请咨询当地农业部门。', 'Mango___Anthracnose': 'Spray: Copper oxychloride 50% WG, 120 g per 100 litres of water (Pakistan-registered label CIR-196311/2021). Wait 10 days after the last spray before picking fruit.', 'Mango___Bacterial_Canker': '尚未核实针对该病害的官方用药剂量——喷药前请咨询当地农业部门。', 'Mango___Cutting_Weevil': '尚未核实针对该病害的官方用药剂量——喷药前请咨询当地农业部门。', 'Mango___Die_Back': '尚未核实喷药剂量——仅有旧试验。请在感染部位下方约7厘米处修剪，并喷洒铜制剂。喷药前请咨询当地农业部门。', 'Mango___Gall_Midge': '尚未核实针对该病害的官方用药剂量——喷药前请咨询当地农业部门。', 'Mango___Powdery_Mildew': 'Spray: Sulphur 80% WDG, 1.875–2.50 kg per hectare in 750–1000 litres of water (Pakistan-registered label).', 'Mango___Sooty_Mould': '尚未核实针对该病害的官方用药剂量——喷药前请咨询当地农业部门。', 'Banana___Sigatoka': '尚未核实针对该病害的官方用药剂量——喷药前请咨询当地农业部门。', 'Guava___Anthracnose': '尚未核实针对该病害的官方用药剂量——喷药前请咨询当地农业部门。', 'Guava___Canker': '尚未核实针对该病害的官方用药剂量——喷药前请咨询当地农业部门。', 'Guava___Dot': '尚未核实针对该病害的官方用药剂量——喷药前请咨询当地农业部门。', 'Guava___Rust': '尚未核实针对该病害的官方用药剂量——喷药前请咨询当地农业部门。', 'Banana___Xanthomonas': '这种病没有化学治疗方法。请在地面处切除并移除病茎，每次切割前用火或消毒剂清洁工具，用叉形木棍去除雄花芽。使用干净无病的种植材料。请咨询当地农业部门。', 'Sugarcane___Banded_Chlorosis': '这是冻害，不是病害——无需喷药。浅色条纹不会严重损害植株。', 'Sugarcane___Brown_Spot': '尚未核实针对该病害的官方用药剂量——喷药前请咨询当地农业部门。', 'Sugarcane___Brown_Rust': '尚未核实针对该病害的官方用药剂量——喷药前请咨询当地农业部门。', 'Sugarcane___Grassy_Shoot': '这种病没有化学治疗方法。播种前将种茎浸泡在52°C热水中18分钟，使用健康无病的种子，拔除并烧毁病丛。不要保留病株的宿根。请咨询当地农业部门。', 'Sugarcane___Pokkah_Boeng': '尚未核实叶面喷药剂量。播种前将种茎浸泡在52°C热水中18分钟，并使用健康种茎。化学浸种请向当地农业部门咨询当前登记的产品——旧药可能已不再登记。', 'Sugarcane___Sett_Rot': '播种前将种茎浸泡在52°C热水中18分钟，并使用来自无病田块的健康种茎。化学浸种请向当地农业部门咨询当前登记的产品。', 'Sugarcane___Smut': '播种前将种茎浸泡在52°C热水中18分钟，并使用健康种茎。种植抗黑穗病品种，定期拔除病丛，不要保留病株的宿根。化学浸种请向当地农业部门咨询当前登记的产品。', 'Sugarcane___Viral_Disease': '病毒病没有化学治疗方法。请使用健康无病毒的种子，种植抗病品种，拔除病株，并防治传播病毒的蚜虫。请咨询当地农业部门。', 'Sugarcane___Yellow_Leaf': '这种病毒病没有化学治疗方法。请使用无病种子和抗病品种，防治蚜虫，并剥除老干叶。请咨询当地农业部门。', 'Cotton___Leaf_curl': '这种病毒没有化学治疗方法。请防治传播它的粉虱，清除杂草和病株，并使用抗病品种。请咨询当地农业部门。', 'Orange___Haunglongbing_(Citrus_greening)': '柑橘黄龙病无法治愈。请防治传播它的木虱，只种植健康的苗木，并移除严重病树。请咨询当地农业部门。'},
+    "ar": {'Tomato___Early_blight': 'Spray: Propineb 500 g per acre (PARC Handbook 2018). Also: difenoconazole 160 ml per acre, or 0.5 ml per litre of water (product label).', 'Tomato___Late_blight': 'Spray: Iprovalicarb + propineb 500 g per acre (PARC Handbook 2018). Also: mancozeb + cymoxanil 600 g per acre, or chlorothalonil + metalaxyl 250 g per acre.', 'Potato___Early_blight': 'Spray: Propineb 500 g per acre (PARC Handbook 2018). Also: metiram + pyraclostrobin 300 g per acre, or difenoconazole 120–160 ml per acre.', 'Potato___Late_blight': 'Spray: Iprovalicarb + propineb 500 g per acre (PARC Handbook 2018). Also: mancozeb + cymoxanil 600 g per acre, chlorothalonil + metalaxyl 250 g per acre, or mancozeb 800 g per acre.', 'Corn_(maize)___Northern_Leaf_Blight': "Spray: Chlorothalonil 2–2.5 g per litre of water (PARC Handbook 2018, listed as 'Maize Leaf Blight').", 'Wheat___Leaf_rust': 'Spray: Propiconazole 200 ml per acre (PARC Handbook 2018). Also: triadimefon 400 g per acre.', 'Wheat___Yellow_rust': 'Spray: Tebuconazole 120 ml per acre (PARC Handbook 2018).', 'Rice___Bacterial_blight': 'Spray: Copper oxychloride 250 g per acre (AARI Faisalabad disease chart).', 'Rice___Brown_spot': 'Spray: Sulphur 1,000 g per acre (product label). Also: difenoconazole + propiconazole 120 g per acre (PARC Handbook 2018).', 'Rice___Leaf_blast': 'Spray: Tricyclazole 120 g per acre (PARC Handbook 2018). Also: tebuconazole + trifloxystrobin 65 g per acre, or difenoconazole 125 ml per acre.', 'Tomato___Bacterial_spot': 'لم يتم العثور على جرعة رسمية باكستانية لهذا المرض — اسأل مكتب الزراعة المحلي قبل الرش.', 'Tomato___Leaf_Mold': 'لم يتم العثور على جرعة رسمية باكستانية لهذا المرض — اسأل مكتب الزراعة المحلي قبل الرش.', 'Tomato___Septoria_leaf_spot': 'لم يتم العثور على جرعة رسمية باكستانية لهذا المرض — اسأل مكتب الزراعة المحلي قبل الرش.', 'Corn_(maize)___Common_rust': 'لم يتم العثور على جرعة رسمية باكستانية لهذا المرض — اسأل مكتب الزراعة المحلي قبل الرش.', 'Pepper,_bell___Bacterial_spot': 'لم يتم العثور على جرعة رسمية باكستانية لهذا المرض — اسأل مكتب الزراعة المحلي قبل الرش.', 'Wheat___Powdery_mildew': 'لم يتم العثور على جرعة رسمية باكستانية لهذا المرض — اسأل مكتب الزراعة المحلي قبل الرش.', 'Wheat___Septoria': 'لم يتم العثور على جرعة رسمية باكستانية لهذا المرض — اسأل مكتب الزراعة المحلي قبل الرش.', 'Mango___Anthracnose': 'Spray: Copper oxychloride 50% WG, 120 g per 100 litres of water (Pakistan-registered label CIR-196311/2021). Wait 10 days after the last spray before picking fruit.', 'Mango___Bacterial_Canker': 'لم يتم التحقق بعد من جرعة رسمية لهذا المرض — اسأل مكتب الزراعة المحلي قبل الرش.', 'Mango___Cutting_Weevil': 'لم يتم التحقق بعد من جرعة رسمية لهذا المرض — اسأل مكتب الزراعة المحلي قبل الرش.', 'Mango___Die_Back': 'لم يتم التحقق من جرعة رش — توجد تجربة قديمة فقط. قم بتقليم حوالي 7 سم أسفل الجزء المصاب ورش مبيدًا نحاسيًا. اسأل مكتب الزراعة المحلي قبل الرش.', 'Mango___Gall_Midge': 'لم يتم التحقق بعد من جرعة رسمية لهذا المرض — اسأل مكتب الزراعة المحلي قبل الرش.', 'Mango___Powdery_Mildew': 'Spray: Sulphur 80% WDG, 1.875–2.50 kg per hectare in 750–1000 litres of water (Pakistan-registered label).', 'Mango___Sooty_Mould': 'لم يتم التحقق بعد من جرعة رسمية لهذا المرض — اسأل مكتب الزراعة المحلي قبل الرش.', 'Banana___Sigatoka': 'لم يتم التحقق بعد من جرعة رسمية لهذا المرض — اسأل مكتب الزراعة المحلي قبل الرش.', 'Guava___Anthracnose': 'لم يتم التحقق بعد من جرعة رسمية لهذا المرض — اسأل مكتب الزراعة المحلي قبل الرش.', 'Guava___Canker': 'لم يتم التحقق بعد من جرعة رسمية لهذا المرض — اسأل مكتب الزراعة المحلي قبل الرش.', 'Guava___Dot': 'لم يتم التحقق بعد من جرعة رسمية لهذا المرض — اسأل مكتب الزراعة المحلي قبل الرش.', 'Guava___Rust': 'لم يتم التحقق بعد من جرعة رسمية لهذا المرض — اسأل مكتب الزراعة المحلي قبل الرش.', 'Banana___Xanthomonas': 'لا يوجد علاج كيميائي لهذا المرض. اقطع وأزل الساق المريضة عند مستوى التربة، ونظف أدوات القطع بالنار أو بمطهر قبل كل قطعة، وأزل البرعم الذكري بعصا متشعبة. استخدم مواد زراعة نظيفة وخالية من الأمراض. اسأل مكتب الزراعة المحلي.', 'Sugarcane___Banded_Chlorosis': 'هذا ضرر من البرد وليس مرضًا — لا حاجة للرش. الخطوط الشاحبة لا تضر النبات بشكل خطير.', 'Sugarcane___Brown_Spot': 'لم يتم التحقق بعد من جرعة رسمية لهذا المرض — اسأل مكتب الزراعة المحلي قبل الرش.', 'Sugarcane___Brown_Rust': 'لم يتم التحقق بعد من جرعة رسمية لهذا المرض — اسأل مكتب الزراعة المحلي قبل الرش.', 'Sugarcane___Grassy_Shoot': 'لا يوجد علاج كيميائي لهذا المرض. قبل الزراعة، انقع العقل في ماء ساخن بدرجة 52 مئوية لمدة 18 دقيقة، واستخدم بذورًا سليمة خالية من الأمراض، واقتلع الكتل المريضة واحرقها. لا تحتفظ بنمو محصول مريض. اسأل مكتب الزراعة المحلي.', 'Sugarcane___Pokkah_Boeng': 'لم يتم التحقق من جرعة رش ورقي. قبل الزراعة، انقع العقل في ماء ساخن بدرجة 52 مئوية لمدة 18 دقيقة واستخدم عقلًا سليمة. بالمعالجة الكيميائية للعقل، اسأل مكتب الزراعة المحلي عن المنتج المسجل حاليًا — فقد لا تكون المنتجات القديمة مسجلة بعد الآن.', 'Sugarcane___Sett_Rot': 'قبل الزراعة، انقع العقل في ماء ساخن بدرجة 52 مئوية لمدة 18 دقيقة واستخدم عقلًا سليمة من حقول خالية من الأمراض. بالمعالجة الكيميائية للعقل، اسأل مكتب الزراعة المحلي عن المنتج المسجل حاليًا.', 'Sugarcane___Smut': 'قبل الزراعة، انقع العقل في ماء ساخن بدرجة 52 مئوية لمدة 18 دقيقة واستخدم عقلًا سليمة. ازرع أصنافًا مقاومة للتفحم، واقتلع الكتل المريضة بانتظام، ولا تحتفظ بنمو محصول مريض. بالمعالجة الكيميائية للعقل، اسأل مكتب الزراعة المحلي عن المنتج المسجل حاليًا.', 'Sugarcane___Viral_Disease': 'لا يوجد علاج كيميائي لأمراض الفيروسات. استخدم بذورًا سليمة خالية من الفيروسات، وازرع أصنافًا مقاومة، واقتلع النباتات المريضة، وكافح حشرات المن التي تنقل الفيروس. اسأل مكتب الزراعة المحلي.', 'Sugarcane___Yellow_Leaf': 'لا يوجد علاج كيميائي لهذا المرض الفيروسي. استخدم بذورًا خالية من الأمراض وأصنافًا مقاومة، وكافح حشرات المن، وأزل الأوراق القديمة الجافة. اسأل مكتب الزراعة المحلي.', 'Cotton___Leaf_curl': 'لا يوجد علاج كيميائي لهذا الفيروس. كافح الذبابة البيضاء (الحشرة الناقلة)، وأزل الأعشاب الضارة والنباتات المريضة، واستخدم أصنافًا مقاومة. اسأل مكتب الزراعة المحلي.', 'Orange___Haunglongbing_(Citrus_greening)': 'لا يوجد علاج لتخضير الحمضيات. كافح حشرة بسيلا الحمضيات الناقلة، وازرع أشجارًا سليمة فقط، وأزل الأشجار المريضة بشدة. اسأل مكتب الزراعة المحلي.'},
 }
 
 SAFETY_TEXT = {

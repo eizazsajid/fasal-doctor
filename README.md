@@ -10,7 +10,7 @@ A farmer takes a photo of a crop leaf. This app tells the disease
 The app speaks 7 languages: English, Urdu, Korean, Italian, German,
 Chinese (Simplified) and Arabic. Pick a language at the top of the page.
 
-It works for 11 crops and 47 leaf types:
+It works for 12 crops and 52 leaf types:
 
 | Crop | What it can find |
 |---|---|
@@ -24,6 +24,7 @@ It works for 11 crops and 47 leaf types:
 | Orange (Citrus) | Citrus greening (Huanglongbing) |
 | Mango | Anthracnose, Bacterial canker, Cutting weevil, Die back, Gall midge, Powdery mildew, Sooty mould, Healthy |
 | Banana | Sigatoka leaf spot, Xanthomonas wilt, Healthy |
+| Guava | Anthracnose, Canker, Dot, Rust, Healthy |
 | Sugarcane | Banded chlorosis, Brown spot, Brown rust, Grassy shoot, Pokkah boeng, Sett rot, Smut, Viral disease, Yellow leaf, Healthy |
 
 ## Medicine dosage (dawa ki khurak)
@@ -46,10 +47,16 @@ and animals away, and follow the pack label if it says a different dose).
   chlorosis, mango die back, sugarcane smut/sett rot/pokkah boeng) — the app
   says so and gives management advice instead of a spray (e.g. hot-water
   sett treatment at 52°C for 18 minutes).
-- **14 diseases still have no dose checked yet** (7 from the first pass +
+- **18 diseases still have no dose checked yet** (7 from the first pass +
   7 mango/banana/sugarcane: bacterial canker, cutting weevil, gall midge,
-  sooty mould, banana sigatoka, sugarcane brown spot and brown rust) — the
-  app says so honestly.
+  sooty mould, banana sigatoka, sugarcane brown spot and brown rust, plus
+  the 4 new guava diseases below) — the app says so honestly.
+- **Guava (new, 26 Nov 2026): no official Pakistan dose found for any of
+  the 4 guava diseases** — the AARI Faisalabad disease chart has no guava
+  row, and the Punjab (UAF) anthracnose paper is a lab test only, not a
+  field dose. The only guava-specific label dose found anywhere is an
+  Indian CIB&RC mancozeb label — not a Pakistan source, so it is NOT used.
+  The app says so honestly for all 4 guava diseases in all 7 languages.
 - **Held out on purpose:** mango die back chemical dose (carbendazim, 2005
   trial only — carbendazim is under residue pressure in Punjab since 2025)
   and the sugarcane sett-dip trio (mancozeb/carboxin/benomyl, AARI 2010 —
@@ -59,22 +66,29 @@ and animals away, and follow the pack label if it says a different dose).
 - A dose is never invented. A wrong dose harms a farmer's crop.
 
 ## How good is it? (honest numbers)
-- **Test accuracy: 89.0%** — tested on 3,852 leaf photos the model had
-  never seen before (test split, 47 classes). Version 2 was 89.3% on
-  25 classes, so accuracy stayed the same while the app learned 22 new
-  leaf types.
-- Best: **mango (96–100% correct) and orange greening (99.5%)** — but read
+- **Test accuracy: 88.4%** — tested on 4,088 leaf photos the model had
+  never seen before (test split, 52 classes; 3,612 correct). Version 3
+  was 89.0% on 47 classes, so accuracy stayed the same while the app
+  learned 5 new guava leaf types.
+- Best: **mango (96–100% correct) and orange greening (99%)** — but read
   the warning below: the mango number is probably too good to be true.
-  Rice brown spot (98%), corn (97–99%), potato (91–96%) stay strong.
-- Weakest: **sugarcane smut (46% found)** and **sugarcane Pokkah boeng
-  (61%) and brown rust (61%)** — the sugarcane classes look alike and
-  get mixed up. **Wheat is still weak** — Powdery mildew only 48% found,
-  Yellow rust 60%, Leaf rust 59%. Wheat photos are field photos (whole
-  plants, not single clean leaves) and the wheat classes look alike.
-  Tomato Early blight is also weak (67% found).
-- Cotton leaf curl: 74% found (precision 98% — when it says leaf curl,
+  Rice brown spot (97%), corn (97–100%), potato (89–97%) stay strong.
+- **Guava is the new weakest area.** Guava healthy is found 98% of the
+  time and guava rust 96% — but rust is over-called (precision 64%: other
+  guava diseases often get called rust). Guava dot is found 68% of the
+  time, **guava anthracnose only 41% and guava canker only 44%** — the
+  guava diseases look alike and get mixed up with each other (and with
+  healthy leaves). The guava disease classes had only 111–157 training
+  photos each, far fewer than the other crops. More guava photos would
+  help more than anything else.
+- Weakest overall is still **wheat** — healthy leaves are found only 24%
+  of the time, Yellow rust 50%, Powdery mildew 59%. Wheat photos are
+  field photos (whole plants, not single clean leaves) and the wheat
+  classes look alike. **Sugarcane smut (44% found)** and tomato Early
+  blight (60% found) are also weak.
+- Cotton leaf curl: 85% found (precision 99% — when it says leaf curl,
   it is almost always right; it sometimes misses it and says healthy).
-  Banana healthy: only 64% found — it is sometimes called Xanthomonas.
+  Banana healthy improved to 84% found (was 64% in v3).
 - **Warning — mango accuracy is probably inflated.** The mango dataset
   (MangoLeafBD) has only about 1,800 distinct leaves; the other 2,200
   photos are zoomed/rotated copies of the same leaves, and there are no
@@ -113,16 +127,21 @@ Then open **http://localhost:8501**.
 | `streamlit_app.py` | The Streamlit version (the one that is live). |
 | `train.py` | The v1 training script (MobileNetV2 transfer learning). |
 | `train_v3.py` | The v3 training script (same recipe, 47 classes). |
+| `train_v4.py` | The v4 training script (same recipe, 52 classes). |
+| `prepare_v4_data.py` | Prepares the guava photos (train/val/test splits). |
 | `prepare_v3_data.py` | Prepares the mango + banana + sugarcane photos (train/val/test splits). |
 | `download_orange.py` | Downloads the orange photos from PlantVillage. |
 | `patch_v3_advice.py` | Adds the 22 new classes + dosage lines to advice.py (all 7 languages). |
 | `test_v3_predict.py` | Spot-checks the v3 model on one test photo per new class. |
-| `data/` | 23,244 leaf photos: train 15,498 / val 3,894 / test 3,852. |
-| `model/fasal_doctor_model_v3.keras` | The trained v3 model (about 22 MB). |
+| `data/` | 24,658 leaf photos: train 16,440 / val 4,130 / test 4,088. |
+| `model/fasal_doctor_model_v4.keras` | The trained v4 model (about 22 MB). |
+| `model/fasal_doctor_model_v3.keras` | The trained v3 model (about 22 MB, kept as backup). |
 | `model/fasal_doctor_model.keras` | The trained v2 model (about 22 MB, kept as backup). |
 | `model/fasal_doctor_model_v1.keras` | The v1 model (12 classes, kept as backup). |
+| `model/class_names_v4.json` | The 52 class names the v4 model knows. |
 | `model/class_names_v3.json` | The 47 class names the v3 model knows. |
 | `model/class_names.json` | The 25 class names the v2 model knows. |
+| `results/test_report_v4.txt` | Full v4 test results (accuracy per disease). |
 | `results/test_report_v3.txt` | Full v3 test results (accuracy per disease). |
 | `results/test_report_v2.txt` | Full v2 test results (accuracy per disease). |
 | `results/test_report.txt` | Full v1 test results. |
@@ -143,6 +162,7 @@ Then open **http://localhost:8501**.
 | Mango | Mendeley Data — MangoLeafBD (hxsnvwty3r); downloaded via its Hugging Face mirror (AfiqN/mango-leaf-disease) | **CC BY-NC 3.0 — non-commercial only** (see warning below) |
 | Banana | Mendeley Data — BananaLSD (9tb7k297ff); downloaded via its Hugging Face mirror (Project-AgML/banana_leaf_disease_classification) | CC-BY-4.0 |
 | Sugarcane | Mendeley Data (9twjtv92vk); downloaded via its Hugging Face mirror (Project-AgML/sugarcane_leaf_disease_classification) | CC-BY-4.0 |
+| Guava | Mendeley Data — Guava Fruits and leaves Dataset (fspx44mwfp) | CC-BY-4.0 |
 
 Notes on honest splits:
 - The Zenodo rice set has 1,914 files but only 349 unique photos — the
@@ -158,11 +178,29 @@ Notes on honest splits:
   As long as the app stays free (no ads, no paid features), this is fine.
   If the app ever earns money, the mango classes must be retrained on a
   commercially licensed dataset first.
+- **Guava download warning:** the downloaded guava zip's SHA-256 did NOT
+  match the checksum published on the Mendeley page, so EVERY guava image
+  was opened and fully decoded with PIL before training — 2,063 originals
+  checked, 1 truncated file found and dropped. Only the ORIGINAL photos
+  were used, never the zip's Augmented copies (near-duplicates would leak
+  across splits). The guava split is group-aware by original photo.
 - The mango split is **not** group-aware: MangoLeafBD has only about 1,800
   distinct leaves and no leaf IDs, so near-identical copies can sit in
   both the training and test splits (see the accuracy warning above).
   Banana and sugarcane used the mirrors' pre-made splits, re-split by the
   same rule as v2.
+
+## How the model was trained (v4 — same recipe as v3)
+- Model: MobileNetV2 (already trained on ImageNet) + a new small head.
+- Image size 128×128, batch 32.
+- Step 1: train only the new head, 10 epochs, lr 1e-3. Best check:
+  **88.1% correct on validation photos** (epoch 9).
+- Step 2: train the last 30 layers too, 5 epochs, lr 1e-5. It did not
+  beat step 1 (best 87.7%), so the final model is the step-1 best
+  checkpoint (same as v2).
+- Final test (photos never used in training): **88.4% correct**
+  (3,612 / 4,088). v3 was 89.0% on 47 classes; v4 is essentially the same
+  while covering 52 classes, including the harder guava photos.
 
 ## How the model was trained (v3 — same recipe as v2)
 - Model: MobileNetV2 (already trained on ImageNet) + a new small head.
@@ -192,7 +230,12 @@ Notes on honest splits:
 The app is **already live** on free Streamlit Community Cloud:
 https://fasal-doctor-ermxyy7va8uuv7jdjnupcm.streamlit.app/
 The live app is deployed from the GitHub repo
-https://github.com/eizazsajid/fasal-doctor (public).
+https://github.com/eizazsajid/fasal-doctor (private since 26 Nov 2026 —
+Streamlit Cloud was given access to private repos, so the app still works).
+**Note (26 Nov 2026): the live app still runs the v3 model.** The v4 model,
+advice and class names are staged in `../fasal-doctor-deploy/` and were
+verified locally (Streamlit boots, HTTP 200, spot-check 3/5 on guava test
+photos); they go live on the next push to GitHub — nothing was pushed yet.
 
 To deploy it yourself: the files that go to GitHub/Streamlit are in
 `../fasal-doctor-deploy/` — `streamlit_app.py`, `advice.py`,
@@ -212,8 +255,9 @@ Settings on Streamlit Cloud.
 - This app gives a **first guess from a photo only**. It is not a doctor
   for plants. Always confirm with your local agriculture office before
   spraying any chemical.
-- It only knows tomato, potato, corn, pepper, wheat, rice and cotton
-  leaves. Other crops will give a wrong answer.
+- It only knows tomato, potato, corn, pepper, wheat, rice, cotton,
+  orange, mango, banana, sugarcane and guava leaves. Other crops will
+  give a wrong answer.
 - The photo must show one clear leaf, in daylight, filling most of the
   picture.
 - The app detects **disease, not nutrient deficiency** — that is a
