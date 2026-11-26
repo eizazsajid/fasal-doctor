@@ -11,6 +11,10 @@ The app speaks 7 languages (English, Urdu, Korean, Italian, German,
 Chinese, Arabic). Only the displayed text is translated - the model,
 the prediction logic and the 25 classes are exactly the same.
 
+The Streamlit header (Fork / GitHub buttons, menu, footer) is hidden with
+CSS so the app looks like a standalone product. The language defaults to
+Urdu, and a short how-to guide is shown on the page itself.
+
 Run locally:  streamlit run streamlit_app.py
 Then open http://localhost:8501 in your browser.
 Deploy free on Streamlit Community Cloud with requirements_streamlit.txt.
@@ -92,19 +96,62 @@ def predict_pil(image, model, lang="en"):
     )
 
 
+# ---------------------------------------------------------------------------
+# Page
+# ---------------------------------------------------------------------------
 if __name__ == "__main__":
+    # set_page_config must be the first Streamlit call.
+    st.set_page_config(page_title="Fasal Doctor - Crop Disease Check", page_icon="🌾")
+
+    # Hide Streamlit's own chrome so the app looks like a standalone product:
+    # the Fork / GitHub buttons, the menu, the footer and the deploy button.
+    # (The profile avatar at the bottom right only shows to the logged-in app
+    # owner; other visitors never see it.)
+    st.markdown(
+        """
+        <style>
+        #MainMenu {visibility: hidden;}
+        footer {visibility: hidden;}
+        header[data-testid="stHeader"] {visibility: hidden;}
+        div[data-testid="stToolbar"] {visibility: hidden;}
+        div[data-testid="stDecoration"] {visibility: hidden;}
+        [data-testid="stAppDeployButton"] {visibility: hidden;}
+        </style>
+        """,
+        unsafe_allow_html=True,
+    )
+
     # Language selector first, so the whole page follows the choice.
+    # Default is Urdu (index 1) - most users are farmers in Pakistan.
     lang = st.selectbox(
         "🌐 Language",
         options=list(LANGUAGES.keys()),
         format_func=lambda code: LANGUAGES[code],
-        index=0,
+        index=1,
     )
     ui = get_ui_text(lang)
 
-    st.set_page_config(page_title="Fasal Doctor - Crop Disease Check")
-    st.title(ui["title"])
-    st.write(ui["subtitle"])
+    # Professional header banner.
+    st.markdown(
+        f"""
+        <div style="background: linear-gradient(135deg, #1b7a3d, #2e9e4f);
+             padding: 18px 20px; border-radius: 14px; color: white;
+             margin-bottom: 14px;">
+          <div style="font-size: 28px; font-weight: 800; line-height: 1.2;">
+            🌾 {ui["title"]}
+          </div>
+          <div style="font-size: 15px; opacity: 0.95; margin-top: 6px;">
+            {ui["subtitle"]}
+          </div>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
+
+    # How-to guide, always visible so first-time users know what to do.
+    st.markdown(f"### {ui['how_to_title']}")
+    st.markdown(ui["how_to"])
+    st.info(ui["how_to_tips"])
 
     uploaded = st.file_uploader(
         ui["upload_label"], type=["jpg", "jpeg", "png"]
@@ -122,3 +169,10 @@ if __name__ == "__main__":
         st.write(confidence)
         st.subheader(ui["heading_what_to_do"])
         st.write(advice_text)
+
+    # Footer credit.
+    st.markdown(
+        f"<hr><p style='text-align:center; color:#666; font-size:13px;'>"
+        f"🌾 {ui['about']}</p>",
+        unsafe_allow_html=True,
+    )

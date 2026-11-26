@@ -202,6 +202,25 @@ UI_TEXT = {
             "This is a first guess from a photo. Please confirm with your local "
             "agriculture office before spraying any chemical."
         ),
+        "how_to_title": "\U0001f4d6 How to use this app",
+        "how_to": (
+            "**1. Pick ONE sick leaf** from the plant \u2014 tomato, potato, corn, "
+            "pepper, wheat, rice or cotton.\n"
+            "**2. Take a clear photo** of the leaf in daylight, close up, with "
+            "the whole leaf in the photo.\n"
+            "**3. Tap Upload** and choose the photo.\n"
+            "**4. Read the result** \u2014 the app tells you the disease, how sure "
+            "it is, and what to do."
+        ),
+        "how_to_tips": (
+            "\U0001f4a1 Tips: one leaf in one photo, not the whole plant. Take the photo "
+            "in daylight. For wheat, take a close-up of a single leaf \u2014 a field "
+            "photo from far away does not work well."
+        ),
+        "about": (
+            "Free for farmers \u2022 Checks 25 diseases in 7 crops \u2022 "
+            "Built by Eizaz Sajid"
+        ),
     },
     "ur": {
         "title": "Fasal Doctor - فصل کی بیماری کی جانچ",
@@ -217,6 +236,24 @@ UI_TEXT = {
             "یہ تصویر سے پہلا اندازہ ہے۔ کوئی دوا چھڑکنے سے پہلے اپنے مقامی "
             "زراعت دفتر سے تصدیق کریں۔"
         ),
+        "how_to_title": "\U0001f4d6 \u0627\u06cc\u067e \u06a9\u06cc\u0633\u06d2 \u0627\u0633\u062a\u0639\u0645\u0627\u0644 \u06a9\u0631\u06cc\u06ba",
+        "how_to": (
+            "**1. \u067e\u0648\u062f\u06d2 \u0633\u06d2 \u0627\u06cc\u06a9 \u0628\u06cc\u0645\u0627\u0631 \u067e\u062a\u0627 \u0686\u0646\u06cc\u06ba** \u2014 \u0679\u0645\u0627\u0679\u0631\u060c \u0622\u0644\u0648\u060c \u0645\u06a9\u0626\u06cc\u060c \u0645\u0631\u0686\u060c \u06af\u0646\u062f\u0645\u060c "
+            "\u0686\u0627\u0648\u0644 \u06cc\u0627 \u06a9\u067e\u0627\u0633\u06d4\n"
+            "**2. \u062f\u0646 \u06a9\u06cc \u0631\u0648\u0634\u0646\u06cc \u0645\u06cc\u06ba \u067e\u062a\u06d2 \u06a9\u06cc \u0635\u0627\u0641 \u062a\u0635\u0648\u06cc\u0631 \u0644\u06cc\u06ba** \u2014 \u0642\u0631\u06cc\u0628 \u0633\u06d2\u060c \u067e\u0648\u0631\u0627 \u067e\u062a\u0627 "
+            "\u062a\u0635\u0648\u06cc\u0631 \u0645\u06cc\u06ba \u0622\u0626\u06d2\u06d4\n"
+            "**3. \u0627\u067e \u0644\u0648\u0688 \u062f\u0628\u0627\u0626\u06cc\u06ba** \u0627\u0648\u0631 \u062a\u0635\u0648\u06cc\u0631 \u0686\u0646\u06cc\u06ba\u06d4\n"
+            "**4. \u0646\u062a\u06cc\u062c\u06c1 \u067e\u0691\u06be\u06cc\u06ba** \u2014 \u0627\u06cc\u067e \u0628\u06cc\u0645\u0627\u0631\u06cc\u060c \u06cc\u0642\u06cc\u0646 \u0627\u0648\u0631 \u06a9\u06cc\u0627 \u06a9\u0631\u0646\u0627 \u06c1\u06d2\u060c \u0628\u062a\u0627 \u062f\u06d2 \u06af\u06cc\u06d4"
+        ),
+        "how_to_tips": (
+            "\U0001f4a1 \u0645\u0634\u0648\u0631\u06c1: \u0627\u06cc\u06a9 \u062a\u0635\u0648\u06cc\u0631 \u0645\u06cc\u06ba \u0627\u06cc\u06a9 \u06c1\u06cc \u067e\u062a\u0627 \u06c1\u0648\u060c \u067e\u0648\u0631\u0627 \u067e\u0648\u062f\u0627 \u0646\u06c1\u06cc\u06ba\u06d4 \u062a\u0635\u0648\u06cc\u0631 \u062f\u0646 \u06a9\u06cc "
+            "\u0631\u0648\u0634\u0646\u06cc \u0645\u06cc\u06ba \u0644\u06cc\u06ba\u06d4 \u06af\u0646\u062f\u0645 \u06a9\u06d2 \u0644\u06cc\u06d2 \u0627\u06cc\u06a9 \u067e\u062a\u06d2 \u06a9\u06cc \u0642\u0631\u06cc\u0628\u06cc \u062a\u0635\u0648\u06cc\u0631 \u0644\u06cc\u06ba \u2014 \u06a9\u06be\u06cc\u062a \u06a9\u06cc "
+            "\u062f\u0648\u0631 \u0633\u06d2 \u0644\u06cc \u06af\u0626\u06cc \u062a\u0635\u0648\u06cc\u0631 \u0679\u06cc\u06a9 \u06a9\u0627\u0645 \u0646\u06c1\u06cc\u06ba \u06a9\u0631\u062a\u06cc\u06d4"
+        ),
+        "about": (
+            "\u06a9\u0633\u0627\u0646\u0648\u06ba \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u0641\u062a \u2022 7 \u0641\u0635\u0644\u0648\u06ba \u06a9\u06cc 25 \u0628\u06cc\u0645\u0627\u0631\u06cc\u0627\u06ba \u0686\u06cc\u06a9 \u06a9\u0631\u062a\u0627 \u06c1\u06d2 \u2022 "
+            "\u0628\u0646\u0627\u0646\u06d2 \u0648\u0627\u0644\u0627: \u0627\u0639\u0632\u0627\u0632 \u0633\u0627\u062c\u062f"
+        ),
     },
     "ko": {
         "title": "Fasal Doctor - 작물 병해 진단",
@@ -231,6 +268,24 @@ UI_TEXT = {
         "note": (
             "사진만으로 내린 첫 추측입니다. 약을 뿌리기 전에 지역 농업 "
             "사무소에 확인하세요."
+        ),
+        "how_to_title": "\U0001f4d6 \uc571 \uc0ac\uc6a9 \ubc29\ubc95",
+        "how_to": (
+            "**1. \ubcd1\ub4e0 \uc78e \ud558\ub098\ub97c \uace0\ub974\uc138\uc694** \u2014 \ud1a0\ub9c8\ud1a0, \uac10\uc790, \uc625\uc218\uc218, \uace0\ucd94, \ubc00, "
+            "\uc300 \ub610\ub294 \ubaa9\ud654.\n"
+            "**2. \ub0ae\uc5d0 \uc78e\uc744 \uac00\uae4c\uc774\uc5d0\uc11c \uc120\uba85\ud558\uac8c \ucc0d\uc73c\uc138\uc694** \u2014 \uc78e \uc804\uccb4\uac00 \uc0ac\uc9c4\uc5d0 "
+            "\ub098\uc640\uc57c \ud569\ub2c8\ub2e4.\n"
+            "**3. \uc5c5\ub85c\ub4dc\ub97c \ub20c\ub7ec** \uc0ac\uc9c4\uc744 \uc120\ud0dd\ud558\uc138\uc694.\n"
+            "**4. \uacb0\uacfc\ub97c \ud655\uc778\ud558\uc138\uc694** \u2014 \uc571\uc774 \ubcd1\uba85, \ud655\uc2e0\ub3c4, \ub300\ucc98 \ubc29\ubc95\uc744 \uc54c\ub824\uc90d\ub2c8\ub2e4."
+        ),
+        "how_to_tips": (
+            "\U0001f4a1 \ud301: \ud55c \uc0ac\uc9c4\uc5d0\ub294 \uc78e \ud558\ub098\ub9cc, \uc2dd\ubb3c \uc804\uccb4\uac00 \uc544\ub2d9\ub2c8\ub2e4. \ub0ae\uc5d0 \ucc0d\uc73c\uc138\uc694. "
+            "\ubc00\uc740 \uc78e \ud558\ub098\ub97c \uac00\uae4c\uc774\uc5d0\uc11c \ucc0d\uc73c\uc138\uc694 \u2014 \uba40\ub9ac\uc11c \ucc0d\uc740 \ubc2d \uc0ac\uc9c4\uc740 \uc798 "
+            "\uc548 \ub429\ub2c8\ub2e4."
+        ),
+        "about": (
+            "\ub18d\ubbfc\uc744 \uc704\ud55c \ubb34\ub8cc \uc571 \u2022 7\uac00\uc9c0 \uc791\ubb3c, 25\uac00\uc9c0 \ubcd1\ud574 \uc9c4\ub2e8 \u2022 "
+            "\uac1c\ubc1c\uc790: Eizaz Sajid"
         ),
     },
     "it": {
@@ -248,6 +303,25 @@ UI_TEXT = {
             "spruzzare qualsiasi prodotto chimico, conferma con il tuo ufficio "
             "agricolo locale."
         ),
+        "how_to_title": "\U0001f4d6 Come usare questa app",
+        "how_to": (
+            "**1. Scegli UNA foglia malata** \u2014 pomodoro, patata, mais, peperone, "
+            "grano, riso o cotone.\n"
+            "**2. Scatta una foto chiara** della foglia alla luce del giorno, da "
+            "vicino, con tutta la foglia nella foto.\n"
+            "**3. Tocca Carica** e scegli la foto.\n"
+            "**4. Leggi il risultato** \u2014 l'app ti dice la malattia, quanto \u00e8 "
+            "sicura e cosa fare."
+        ),
+        "how_to_tips": (
+            "\U0001f4a1 Consigli: una sola foglia per foto, non tutta la pianta. Scatta "
+            "la foto alla luce del giorno. Per il grano, fotografa una singola "
+            "foglia da vicino \u2014 le foto del campo da lontano non funzionano bene."
+        ),
+        "about": (
+            "Gratis per gli agricoltori \u2022 Controlla 25 malattie in 7 colture \u2022 "
+            "Creata da Eizaz Sajid"
+        ),
     },
     "de": {
         "title": "Fasal Doctor - Prüfung auf Pflanzenkrankheiten",
@@ -264,6 +338,26 @@ UI_TEXT = {
             "bestätigen Sie dies bei Ihrem örtlichen Landwirtschaftsamt, bevor "
             "Sie Chemikalien sprühen."
         ),
+        "how_to_title": "\U0001f4d6 So benutzen Sie diese App",
+        "how_to": (
+            "**1. W\u00e4hlen Sie EIN krankes Blatt** \u2014 Tomate, Kartoffel, Mais, "
+            "Paprika, Weizen, Reis oder Baumwolle.\n"
+            "**2. Machen Sie ein klares Foto** des Blattes bei Tageslicht, aus "
+            "der N\u00e4he, mit dem ganzen Blatt im Bild.\n"
+            "**3. Tippen Sie auf Hochladen** und w\u00e4hlen Sie das Foto.\n"
+            "**4. Lesen Sie das Ergebnis** \u2014 die App nennt die Krankheit, wie "
+            "sicher sie ist und was zu tun ist."
+        ),
+        "how_to_tips": (
+            "\U0001f4a1 Tipps: ein Blatt pro Foto, nicht die ganze Pflanze. "
+            "Fotografieren Sie bei Tageslicht. F\u00fcr Weizen: ein einzelnes Blatt "
+            "aus der N\u00e4he fotografieren \u2014 Feldaufnahmen aus der Ferne "
+            "funktionieren nicht gut."
+        ),
+        "about": (
+            "Kostenlos f\u00fcr Landwirte \u2022 Pr\u00fcft 25 Krankheiten in 7 Kulturen \u2022 "
+            "Erstellt von Eizaz Sajid"
+        ),
     },
     "zh": {
         "title": "Fasal Doctor - 作物病害检测",
@@ -279,6 +373,21 @@ UI_TEXT = {
             "这只是根据照片作出的初步判断。喷洒任何化学药剂之前，请先向当地"
             "农业部门确认。"
         ),
+        "how_to_title": "\U0001f4d6 \u5982\u4f55\u4f7f\u7528\u672c\u5e94\u7528",
+        "how_to": (
+            "**1. \u6311\u9009\u4e00\u7247\u75c5\u53f6**\u2014\u2014\u756a\u8304\u3001\u571f\u8c46\u3001\u7389\u7c73\u3001\u8fa3\u6912\u3001\u5c0f\u9ea6\u3001\u6c34\u7a3b\u6216\u68c9\u82b1\u3002\n"
+            "**2. \u5728\u767d\u5929\u8fd1\u8ddd\u7a0d\u62cd\u4e00\u5f20\u6e05\u6670\u7684\u7167\u7247**\uff0c\u6574\u7247\u53f6\u5b50\u90fd\u8981\u62cd\u8fdb\u7167\u7247\u3002\n"
+            "**3. \u70b9\u51fb\u4e0a\u4f20**\uff0c\u9009\u62e9\u7167\u7247\u3002\n"
+            "**4. \u67e5\u770b\u7ed3\u679c**\u2014\u2014\u5e94\u7528\u4f1a\u544a\u8bc9\u60a8\u75c5\u540d\u3001\u53ef\u4fe1\u5ea6\u4ee5\u53ca\u5904\u7406\u65b9\u6cd5\u3002"
+        ),
+        "how_to_tips": (
+            "\U0001f4a1 \u63d0\u793a\uff1a\u4e00\u5f20\u7167\u7247\u53ea\u62cd\u4e00\u7247\u53f6\u5b50\uff0c\u4e0d\u8981\u62cd\u6574\u682a\u690d\u7269\u3002\u8bf7\u5728\u767d\u5929\u62cd\u7167\u3002"
+            "\u5c0f\u9ea6\u8bf7\u8fd1\u8ddd\u7a0d\u62cd\u5355\u7247\u53f6\u5b50\u2014\u2014\u8fdc\u5904\u62cd\u7684\u7530\u95f4\u7167\u7247\u6548\u679c\u4e0d\u597d\u3002"
+        ),
+        "about": (
+            "\u514d\u8d39\u4f9b\u519c\u6c11\u4f7f\u7528 \u2022 \u53ef\u68c0\u67e5 7 \u79cd\u4f5c\u7269\u7684 25 \u79cd\u75c5\u5bb3 \u2022 "
+            "\u5f00\u53d1\u8005\uff1aEizaz Sajid"
+        ),
     },
     "ar": {
         "title": "Fasal Doctor - فحص أمراض المحاصيل",
@@ -293,6 +402,24 @@ UI_TEXT = {
         "note": (
             "هذا مجرد تخمين أولي من صورة. يرجى التأكد من مكتب الزراعة المحلي "
             "قبل رش أي مادة كيميائية."
+        ),
+        "how_to_title": "\U0001f4d6 \u0643\u064a\u0641\u064a\u0629 \u0627\u0633\u062a\u062e\u062f\u0627\u0645 \u0647\u0630\u0627 \u0627\u0644\u062a\u0637\u0628\u064a\u0642",
+        "how_to": (
+            "**1. \u0627\u062e\u062a\u0631 \u0648\u0631\u0642\u0629 \u0645\u0631\u064a\u0636\u0629 \u0648\u0627\u062d\u062f\u0629** \u2014 \u0637\u0645\u0627\u0637\u0645 \u0623\u0648 \u0628\u0637\u0627\u0637\u0633 \u0623\u0648 \u0630\u0631\u0629 \u0623\u0648 \u0641\u0644\u0641\u0644 \u0623\u0648 "
+            "\u0642\u0645\u062d \u0623\u0648 \u0623\u0631\u0632 \u0623\u0648 \u0642\u0637\u0646.\n"
+            "**2. \u0627\u0644\u062a\u0642\u0637 \u0635\u0648\u0631\u0629 \u0648\u0627\u0636\u062d\u0629** \u0644\u0644\u0648\u0631\u0642\u0629 \u0641\u064a \u0636\u0648\u0621 \u0627\u0644\u0646\u0647\u0627\u0631\u060c \u0645\u0646 \u0642\u0631\u064a\u0628\u060c \u0628\u062d\u064a\u062b \u062a\u0638\u0647\u0631 "
+            "\u0627\u0644\u0648\u0631\u0642\u0629 \u0643\u0627\u0645\u0644\u0629 \u0641\u064a \u0627\u0644\u0635\u0648\u0631\u0629.\n"
+            "**3. \u0627\u0636\u063a\u0637 \u0632\u0631 \u0627\u0644\u0631\u0641\u0639** \u0648\u0627\u062e\u062a\u0631 \u0627\u0644\u0635\u0648\u0631\u0629.\n"
+            "**4. \u0627\u0642\u0631\u0623 \u0627\u0644\u0646\u062a\u064a\u062c\u0629** \u2014 \u0633\u064a\u062e\u0628\u0631\u0643 \u0627\u0644\u062a\u0637\u0628\u064a\u0642 \u0628\u0627\u0644\u0645\u0631\u0636 \u0648\u0645\u062f\u0649 \u0627\u0644\u062b\u0642\u0629 \u0628\u0647 \u0648\u0645\u0627 \u064a\u062c\u0628 "
+            "\u0641\u0639\u0644\u0647."
+        ),
+        "how_to_tips": (
+            "\U0001f4a1 \u0646\u0635\u0627\u0626\u062d: \u0648\u0631\u0642\u0629 \u0648\u0627\u062d\u062f\u0629 \u0641\u064a \u0627\u0644\u0635\u0648\u0631\u0629\u060c \u0648\u0644\u064a\u0633 \u0627\u0644\u0646\u0628\u0627\u062a \u0643\u0644\u0647. \u0627\u0644\u062a\u0642\u0637 \u0627\u0644\u0635\u0648\u0631\u0629 \u0641\u064a \u0636\u0648\u0621 \u0627\u0644\u0646\u0647\u0627\u0631. \u0627\u0644\u0646\u0633\u0628\u0629 \u0644\u0644\u0642\u0645\u062d\u060c \u0627\u0644\u062a\u0642\u0637 \u0635\u0648\u0631\u0629 \u0642\u0631\u064a\u0628\u0629 \u0644\u0648\u0631\u0642\u0629 \u0648\u0627\u062d\u062f\u0629 \u2014 \u0635\u0648\u0631 "
+            "\u0627\u0644\u062d\u0642\u0644 \u0645\u0646 \u0628\u0639\u064a\u062f \u0644\u0627 \u062a\u0639\u0645\u0644 \u062c\u064a\u062f\u064b\u0627."
+        ),
+        "about": (
+            "\u0645\u062c\u0627\u0646\u064a \u0644\u0644\u0645\u0632\u0627\u0631\u0639\u064a\u0646 \u2022 \u064a\u0641\u062d\u0635 25 \u0645\u0631\u0636\u064b\u0627 \u0641\u064a 7 \u0645\u062d\u0627\u0635\u064a\u0644 \u2022 "
+            "\u0635\u0645\u0645\u0647 \u0625\u0639\u0632\u0627\u0632 \u0633\u0627\u062c\u062f"
         ),
     },
 }
