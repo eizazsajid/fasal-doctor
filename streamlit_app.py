@@ -105,8 +105,9 @@ if __name__ == "__main__":
 
     # Hide Streamlit's own chrome so the app looks like a standalone product:
     # the Fork / GitHub buttons, the menu, the footer and the deploy button.
-    # (The profile avatar at the bottom right only shows to the logged-in app
-    # owner; other visitors never see it.)
+    # Also hide the bottom-right creator avatar and the red "Made with
+    # Streamlit" crown badge (both live outside the app's <main>, but the
+    # injected <style> applies to the whole document, like the header rules).
     st.markdown(
         """
         <style>
@@ -116,6 +117,9 @@ if __name__ == "__main__":
         div[data-testid="stToolbar"] {visibility: hidden;}
         div[data-testid="stDecoration"] {visibility: hidden;}
         [data-testid="stAppDeployButton"] {visibility: hidden;}
+        a[aria-label="App Creator Avatar"] {display: none !important;}
+        img[alt="App Creator Avatar"] {display: none !important;}
+        a[href="https://streamlit.io/cloud"] {display: none !important;}
         </style>
         """,
         unsafe_allow_html=True,
