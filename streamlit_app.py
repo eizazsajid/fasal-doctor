@@ -331,22 +331,31 @@ if __name__ == "__main__":
         st.stop()
 
     # --- Restore the login session, if one was saved ---
+    # NOTE: a fresh Supabase client is built on every rerun, so the saved
+    # tokens must be attached on EVERY run — not only when `user` is missing.
+    # Otherwise history save/load silently fails (the database only allows
+    # a logged-in user to save their own rows).
     user = st.session_state.get("user")
-    if user is None and st.session_state.get("sb_access_token"):
+    if st.session_state.get("sb_access_token"):
         try:
             sb.auth.set_session(
                 st.session_state["sb_access_token"],
                 st.session_state["sb_refresh_token"],
             )
-            me = sb.auth.get_user()
-            if me and me.user:
-                meta = me.user.user_metadata or {}
-                user = {
-                    "id": me.user.id,
-                    "email": me.user.email,
-                    "name": meta.get("full_name", me.user.email),
-                }
-                st.session_state["user"] = user
+            sess = sb.auth.get_session()
+            if sess and sess.access_token:
+                st.session_state["sb_access_token"] = sess.access_token
+                st.session_state["sb_refresh_token"] = sess.refresh_token
+            if user is None:
+                me = sb.auth.get_user()
+                if me and me.user:
+                    meta = me.user.user_metadata or {}
+                    user = {
+                        "id": me.user.id,
+                        "email": me.user.email,
+                        "name": meta.get("full_name", me.user.email),
+                    }
+                    st.session_state["user"] = user
         except Exception:
             st.session_state.pop("sb_access_token", None)
             st.session_state.pop("sb_refresh_token", None)
