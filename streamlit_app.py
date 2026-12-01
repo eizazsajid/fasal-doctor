@@ -10,7 +10,7 @@ history (Supabase table `checks`) and shown on the Dashboard tab. Leaf
 PHOTOS are never stored - only the result (disease, confidence, date).
 
 The app speaks 7 languages for the leaf check (English, Urdu, Korean,
-Italian, German, Chinese, Arabic). Login / dashboard / privacy screens are
+Italian, German, Chinese, Hindi). Login / dashboard / privacy screens are
 in Urdu and English (English fallback for other languages).
 
 Setup: the app needs SUPABASE_URL and SUPABASE_ANON_KEY - set them in
