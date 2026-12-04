@@ -272,7 +272,10 @@ if __name__ == "__main__":
     st.set_page_config(page_title="Fasal Doctor - Crop Disease Check", page_icon="🌾")
 
     # Hide Streamlit's own chrome so the app looks like a standalone product:
-    # the Fork / GitHub buttons, the menu, the footer and the deploy button.
+    # the GitHub / Fork button in the top-right toolbar, the deploy button,
+    # the menu and the footer. `display: none !important` is used (not just
+    # `visibility: hidden`) because newer Streamlit versions re-render the
+    # toolbar and the old selectors no longer caught the GitHub icon.
     # (The bottom-right creator avatar + red crown badge live in Streamlit's
     # hosting page outside the app frame, so in-app CSS cannot hide them.)
     st.markdown(
@@ -280,10 +283,12 @@ if __name__ == "__main__":
         <style>
         #MainMenu {visibility: hidden;}
         footer {visibility: hidden;}
-        header[data-testid="stHeader"] {visibility: hidden;}
-        div[data-testid="stToolbar"] {visibility: hidden;}
+        header[data-testid="stHeader"] {display: none !important;}
+        .stAppHeader {display: none !important;}
+        div[data-testid="stToolbar"] {display: none !important;}
         div[data-testid="stDecoration"] {visibility: hidden;}
-        [data-testid="stAppDeployButton"] {visibility: hidden;}
+        [data-testid="stAppDeployButton"] {display: none !important;}
+        header a[href*="github.com"] {display: none !important;}
         a[aria-label="App Creator Avatar"] {display: none !important;}
         img[alt="App Creator Avatar"] {display: none !important;}
         a[href="https://streamlit.io/cloud"] {display: none !important;}
