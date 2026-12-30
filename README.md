@@ -262,3 +262,63 @@ Settings on Streamlit Cloud.
   picture.
 - The app detects **disease, not nutrient deficiency** — that is a
   future version.
+
+
+## Live demo
+
+**Try Fasal Doctor live:** https://fasal-doctor-ermxyy7va8uuv7jdjnupcm.streamlit.app/
+
+No sign-up is needed: pick a language, upload or take a photo of one clear leaf, and the app returns the most likely disease (or "healthy"), a confidence percentage, the top-3 guesses and plain-language advice. The free Streamlit host puts the app to sleep when it is unused, so the first visit after a quiet spell can take a minute to wake up — that delay is the host starting the app and loading the model, not a broken link.
+
+## Screenshots
+
+> Screenshot images are not committed to this repository yet, so this section is a placeholder with the exact shots to add — no broken image links. Until they are added, the [live demo](https://fasal-doctor-ermxyy7va8uuv7jdjnupcm.streamlit.app/) is the visual reference.
+
+| Screenshot to add | What it should show | Suggested file |
+|---|---|---|
+| Home / upload screen | Language picker, crop photo upload and camera option | `docs/screenshots/home.png` |
+| Result screen | Leaf photo with the predicted disease, confidence percentage and top-3 guesses | `docs/screenshots/result.png` |
+| Advice screen | Plain-language advice and spray dosage in the selected language | `docs/screenshots/advice.png` |
+| Mobile view | The same result flow on a phone-sized screen, as a farmer would see it | `docs/screenshots/mobile.png` |
+
+To finish this section: save the four images under `docs/screenshots/` with the file names above, then replace this table with image embeds such as `![Home screen](docs/screenshots/home.png)`.
+
+## Project architecture
+
+Fasal Doctor is a single Streamlit app with the model, labels and advice kept as separate files, so each part can be updated without touching the others:
+
+```text
+Farmer's phone / browser
+        |
+        |  leaf photo (upload or camera)
+        v
+streamlit_app.py  (Streamlit UI, hosted on Streamlit Community Cloud)
+        |-- resizes the photo to 128x128 and scales pixels to 0-1
+        |-- fasal_doctor_model.keras  (MobileNetV2, ImageNet-pretrained,
+        |                              fine-tuned; 52 crop/disease classes)
+        |-- class_names.json          (maps each model output to a
+        |                              crop + disease label)
+        |-- shows top-3 guesses with confidence; warns when the top
+        |   guess is under 50% confident
+        |-- advice.py                 (per-disease advice, spray dosage
+        |                              and translations in 7 languages)
+        |-- optional feedback         (saved to Supabase when configured;
+                                       the app runs normally without it)
+        v
+Disease name + confidence + simple advice, in the chosen language
+```
+
+| File | Role |
+|---|---|
+| `streamlit_app.py` | The whole app: language picker, photo upload/camera, image pre-processing, prediction, confidence display and result layout |
+| `fasal_doctor_model.keras` | Trained MobileNetV2 model (transfer learning from ImageNet, then fine-tuned) covering 12 crops and 52 leaf classes |
+| `class_names.json` | Ordered class labels that turn the model's numeric output into readable crop and disease names |
+| `advice.py` | Advice text, medicine dosage and translations, kept apart from the UI so wording can be fixed without retraining or redeploying the model |
+| `requirements.txt` | Pinned dependencies (Streamlit, TensorFlow CPU, Pillow, NumPy) for Streamlit Community Cloud |
+
+Design choices worth noting:
+
+- **Inference runs in the app itself** — there is no separate API server to host or pay for; Streamlit Cloud loads the `.keras` model once (cached) and predicts in-process.
+- **Uncertainty is shown, not hidden** — the result includes a confidence percentage and the top-3 guesses, with an explicit warning below 50% confidence, because a wrong-but-confident disease name could lead to the wrong spray.
+- **Advice is data, not code paths** — disease guidance and dosages live in `advice.py`, sourced from official references (see "Medicine dosage" above), and are only shown where an official dose was found.
+- **Feedback is optional and fail-safe** — thumbs-up/down feedback is written to Supabase only when its secrets are configured; if it is missing or unreachable, diagnosis still works.
